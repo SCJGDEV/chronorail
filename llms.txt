@@ -3,7 +3,7 @@
 > A free, curated, AI-readable directory of music-production tools: DAWs, plugins, sample packs, hardware, AI music tools, learning, distribution and related services. Part of ChronoWare, made by SCJG (Pagosa Springs, Colorado).
 
 ## Data
-- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 330 listings, generated 2026-11-29.
+- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 349 listings, generated 2026-11-30.
 - [Categories](https://chronorail.si/data/categories.json): 29 category slugs with module codes.
 - [Stacks](https://chronorail.si/data/stacks.json): curated lists of listing IDs.
 
@@ -25,7 +25,7 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 - DW DAWs (daws): 13
 - VI Virtual instruments (virtual-instruments): 21
 - FX Effects plugins (effects-plugins): 21
-- MD Utility & MIDI plugins (utility-midi-plugins): 9
+- MD Utility & MIDI plugins (utility-midi-plugins): 10
 - SP Sample packs & libraries (sample-packs-libraries): 11
 - SM Sample managers (sample-managers): 8
 - IF Audio interfaces (audio-interfaces): 11
@@ -33,21 +33,21 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 - MN Monitors & headphones (monitors-headphones): 10
 - MC Microphones (microphones): 9
 - HS Hardware synths & drum machines (hardware-synths-drum-machines): 9
-- OB Outboard processors (outboard-processors): 20
+- OB Outboard processors (outboard-processors): 22
 - AG AI music generation (ai-music-generation): 9
 - AS AI stems, mix & master (ai-stems-mix-master): 10
 - MX Mixing & mastering software (mixing-mastering-software): 9
-- MT Analysis & metering (analysis-metering): 11
-- ED Learning & education (learning-education): 8
+- MT Analysis & metering (analysis-metering): 12
+- ED Learning & education (learning-education): 9
 - DS Distribution & aggregators (distribution-aggregators): 9
 - MK Marketplaces (marketplaces): 9
-- CO Collaboration & feedback (collaboration-feedback): 8
-- NT Notation & scoring (notation-scoring): 14
+- CO Collaboration & feedback (collaboration-feedback): 9
+- NT Notation & scoring (notation-scoring): 17
 - DJ Live & DJ performance (live-dj-performance): 10
 - MB Mobile music apps (mobile-music-apps): 10
-- FR Field recording & sound design (field-recording-sound-design): 12
-- PR Publishing, rights & metadata (publishing-rights-metadata): 19
-- CM Communities & forums (communities-forums): 14
-- GT Guitar & amp tools (guitar-amp-tools): 9
-- VX Vocal tools (vocal-tools): 9
-- DR Drum & groove tools (drum-groove-tools): 9
+- FR Field recording & sound design (field-recording-sound-design): 13
+- PR Publishing, rights & metadata (publishing-rights-metadata): 21
+- CM Communities & forums (communities-forums): 18
+- GT Guitar & amp tools (guitar-amp-tools): 10
+- VX Vocal tools (vocal-tools): 10
+- DR Drum & groove tools (drum-groove-tools): 10

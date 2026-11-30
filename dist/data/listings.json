@@ -995,6 +995,42 @@
       "sample": false
     },
     {
+      "id": "audiveris",
+      "name": "Audiveris",
+      "maker": "Audiveris",
+      "category": "notation-scoring",
+      "subcategory": "optical-music-recognition",
+      "tags": [
+        "omr",
+        "sheet-music",
+        "musicxml",
+        "open-source"
+      ],
+      "short_description": "Open-source app that reads scanned or PDF scores and exports editable MusicXML.",
+      "who_its_for": "Arrangers digitizing printed or PDF sheet music",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [
+        "Standalone"
+      ],
+      "price_type": "free",
+      "price_note": "Open source; free download, no price shown",
+      "license": "AGPL-3.0",
+      "official_url": "https://audiveris.github.io/audiveris/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-11-29",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "kymatica-aum",
       "name": "AUM",
       "maker": "Kymatica AB",
@@ -1997,6 +2033,36 @@
       "sample": false
     },
     {
+      "id": "golden-age-audio-comp-54-mkiii",
+      "name": "Comp-54 MKIII",
+      "maker": "Golden Age Audio",
+      "category": "outboard-processors",
+      "subcategory": "diode-bridge-compressor",
+      "tags": [
+        "compressor",
+        "2254-style",
+        "mono",
+        "hardware"
+      ],
+      "short_description": "Mono diode-bridge compressor in the 2254 style; link two for stereo; sidechain high-pass.",
+      "who_its_for": "Budget hardware buyers tracking vocals or drums",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "US price $399",
+      "license": "N/A (hardware)",
+      "official_url": "https://goldenageaudio.com/outboard-hardware/compressors/comp-54-mkiii/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-11-29",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "eastwest-composercloud-plus",
       "name": "ComposerCloud+",
       "maker": "EastWest Sounds",
@@ -2185,6 +2251,38 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "cycling-74-forum",
+      "name": "Cycling '74 Forum",
+      "maker": "Cycling '74",
+      "category": "communities-forums",
+      "subcategory": "vendor-user-forum",
+      "tags": [
+        "forum",
+        "max",
+        "max-for-live",
+        "rnbo"
+      ],
+      "short_description": "Official forum for Max, Max for Live, RNBO, Gen and Jitter questions and projects.",
+      "who_its_for": "Max and Max for Live patchers",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Readable without sign-in; no fees shown · UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://cycling74.com/forums",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -2900,6 +2998,37 @@
       "sample": false
     },
     {
+      "id": "easy-song",
+      "name": "Easy Song",
+      "maker": "Easy Song",
+      "category": "publishing-rights-metadata",
+      "subcategory": "mechanical-licensing",
+      "tags": [
+        "cover-songs",
+        "mechanical-license",
+        "distribution"
+      ],
+      "short_description": "Gets mechanical licences for cover songs and distributes releases to stores.",
+      "who_its_for": "Artists releasing cover songs",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "varies",
+      "price_note": "Distribution $9.99/track once; cover licence $19.99 per song per format + royalties; custom licensing $399 (up to 5 songs) + 30% of publisher fees; list prices",
+      "license": "N/A (service)",
+      "official_url": "https://www.easysong.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-11-29",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "faderfox-ec4",
       "name": "EC4",
       "maker": "Faderfox",
@@ -3548,6 +3677,37 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "image-line-fl-studio-forum",
+      "name": "FL Studio Forum",
+      "maker": "Image-Line",
+      "category": "communities-forums",
+      "subcategory": "vendor-user-forum",
+      "tags": [
+        "forum",
+        "fl-studio",
+        "scripting"
+      ],
+      "short_description": "Image-Line's official boards for FL Studio help, presets, scripting and song sharing.",
+      "who_its_for": "FL Studio users",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Readable without sign-in; no fees shown · UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://forum.image-line.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -4782,6 +4942,35 @@
       "price_note": "Mac $299; iOS $39.99; Le editions free; Windows plugin price UNVERIFIED",
       "license": "UNVERIFIED",
       "official_url": "https://www.korg.com/us/products/software/korg_gadget/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "krotos-studio",
+      "name": "Krotos Studio",
+      "maker": "Krotos",
+      "category": "field-recording-sound-design",
+      "subcategory": "sound-effects-performer",
+      "tags": [
+        "sound-effects",
+        "foley",
+        "subscription"
+      ],
+      "short_description": "Subscription app for performing Foley, ambiences and whooshes in real time.",
+      "who_its_for": "Producers and editors needing quick custom sound effects",
+      "platforms": [],
+      "formats": [],
+      "price_type": "subscription",
+      "price_note": "Studio $19.99 / Pro $49.99 / Max $83.33 per month billed yearly (list); free trial; monthly-billing prices, OS and plugin formats UNVERIFIED",
+      "license": "UNVERIFIED",
+      "official_url": "https://krotos.studio/",
       "affiliate_ok": false,
       "affiliate_url": "",
       "featured": false,
@@ -7658,6 +7847,41 @@
       "sample": false
     },
     {
+      "id": "playscore-2",
+      "name": "PlayScore 2",
+      "maker": "PlayScore",
+      "category": "notation-scoring",
+      "subcategory": "sheet-music-scanner",
+      "tags": [
+        "sheet-music",
+        "scanner",
+        "midi",
+        "musicxml",
+        "mobile"
+      ],
+      "short_description": "Scans photos or PDFs of sheet music, plays them back and exports MIDI or MusicXML.",
+      "who_its_for": "Singers, students and teachers learning from printed music",
+      "platforms": [
+        "iOS",
+        "Android",
+        "Windows"
+      ],
+      "formats": [],
+      "price_type": "unknown",
+      "price_note": "Sold via App Store / Google Play / Windows Store; price not on maker page · UNVERIFIED",
+      "license": "UNVERIFIED",
+      "official_url": "https://www.playscore.co/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "plugdata",
       "name": "plugdata",
       "maker": "plugdata",
@@ -7844,6 +8068,36 @@
       "sample": false
     },
     {
+      "id": "golden-age-audio-pre-73-mkiv",
+      "name": "Pre-73 MkIV",
+      "maker": "Golden Age Audio",
+      "category": "outboard-processors",
+      "subcategory": "mic-preamp",
+      "tags": [
+        "mic-preamp",
+        "di",
+        "1073-style",
+        "hardware"
+      ],
+      "short_description": "Half-rack British-style mic preamp and DI with 80 dB gain, high-pass, Air EQ and output pad.",
+      "who_its_for": "Home recordists upgrading their interface preamps",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "US price $349",
+      "license": "N/A (hardware)",
+      "official_url": "https://goldenageaudio.com/outboard-hardware/preamps/pre-73-mk-iv/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-11-29",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "avid-pro-tools",
       "name": "Pro Tools",
       "maker": "Avid",
@@ -7909,6 +8163,38 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "pure-data-forum",
+      "name": "Pure Data Forum",
+      "maker": "PURE DATA forum~",
+      "category": "communities-forums",
+      "subcategory": "user-forum",
+      "tags": [
+        "forum",
+        "pure-data",
+        "plugdata",
+        "patching"
+      ],
+      "short_description": "Community forum for Pure Data users to ask questions and share patches and abstractions.",
+      "who_its_for": "Pd and plugdata patchers",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Readable without sign-in; no fees shown · UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://forum.pdpatchrepo.info/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -8322,6 +8608,38 @@
       "sample": false
     },
     {
+      "id": "renoise-forums",
+      "name": "Renoise Forums",
+      "maker": "Renoise",
+      "category": "communities-forums",
+      "subcategory": "vendor-user-forum",
+      "tags": [
+        "forum",
+        "renoise",
+        "tracker",
+        "lua"
+      ],
+      "short_description": "Official Renoise board for tracker questions, user-made tools, bug reports and song sharing.",
+      "who_its_for": "Tracker users and Renoise owners",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Readable without sign-in; no fees shown · UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://forum.renoise.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "reverb",
       "name": "Reverb",
       "maker": "Reverb.com LLC",
@@ -8582,6 +8900,73 @@
       "verification_status": "verified",
       "last_checked": "2026-11-06",
       "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "doremir-music-research-scorecloud",
+      "name": "ScoreCloud",
+      "maker": "Doremir Music Research",
+      "category": "notation-scoring",
+      "subcategory": "audio-to-notation",
+      "tags": [
+        "notation",
+        "transcription",
+        "midi",
+        "musicxml"
+      ],
+      "short_description": "Notation app that turns played audio or MIDI into scores and lead sheets; exports PDF, MusicXML and MIDI.",
+      "who_its_for": "Songwriters who play ideas rather than type notes",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "iOS"
+      ],
+      "formats": [
+        "Standalone"
+      ],
+      "price_type": "freemium",
+      "price_note": "Free / Plus $5.99/mo / Songwriter $11.99/mo / Pro $20.99/mo; iOS Express app paid upfront (price UNVERIFIED)",
+      "license": "Proprietary",
+      "official_url": "https://scorecloud.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-11-29",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "sentric-music",
+      "name": "Sentric Music Publishing",
+      "maker": "Sentric Music Publishing",
+      "category": "publishing-rights-metadata",
+      "subcategory": "global-publishing-administrator",
+      "tags": [
+        "publishing",
+        "royalties",
+        "songwriters"
+      ],
+      "short_description": "Publishing administrator that registers songs and collects songwriter royalties via an online dashboard.",
+      "who_its_for": "Independent songwriters collecting publishing income",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "unknown",
+      "price_note": "80/20 royalty split in writer's favour; 28-day rolling contract; any sign-up fee UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://www.sentric.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -9415,6 +9800,38 @@
       "sample": false
     },
     {
+      "id": "soundfly",
+      "name": "Soundfly",
+      "maker": "Soundfly",
+      "category": "learning-education",
+      "subcategory": "online-courses",
+      "tags": [
+        "courses",
+        "production",
+        "songwriting",
+        "theory"
+      ],
+      "short_description": "Online courses in production, songwriting, theory and mixing by subscription.",
+      "who_its_for": "Self-taught producers who want structured courses",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "subscription",
+      "price_note": "Membership $12/mo or $96/yr; Friend of the Fly $39/mo or $312/yr; mentor programme price UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://soundfly.com/subscription",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-11-29",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "soundgym",
       "name": "SoundGym",
       "maker": "SoundGym",
@@ -10088,6 +10505,43 @@
       "sample": false
     },
     {
+      "id": "surge-synth-team-stochas",
+      "name": "Stochas",
+      "maker": "Surge Synth Team",
+      "category": "utility-midi-plugins",
+      "subcategory": "step-sequencer",
+      "tags": [
+        "sequencer",
+        "probability",
+        "polyrhythm",
+        "open-source"
+      ],
+      "short_description": "Open-source step sequencer that adds probability and polyrhythms to MIDI patterns.",
+      "who_its_for": "Producers wanting chance-based drum and melodic patterns",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [
+        "VST3",
+        "AU"
+      ],
+      "price_type": "free",
+      "price_note": "Open source; binaries on GitHub, no price shown · UNVERIFIED",
+      "license": "Open source (licence name UNVERIFIED)",
+      "official_url": "https://stochas.org/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "moog-subsequent-37",
       "name": "Subsequent 37",
       "maker": "Moog Music",
@@ -10611,6 +11065,45 @@
       "sample": false
     },
     {
+      "id": "tokyo-dawn-labs-tdr-prism",
+      "name": "TDR Prism",
+      "maker": "Tokyo Dawn Labs",
+      "category": "analysis-metering",
+      "subcategory": "spectrum-analyzer",
+      "tags": [
+        "analyzer",
+        "spectrum",
+        "metering",
+        "free"
+      ],
+      "short_description": "Free spectrum analyzer with a hearing-weighted display, masking view and sidechain input.",
+      "who_its_for": "Mixing engineers checking frequency balance",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [
+        "VST",
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "price_type": "free",
+      "price_note": "Free download",
+      "license": "UNVERIFIED",
+      "official_url": "https://www.tokyodawn.net/tdr-prism/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-11-29",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "the-mlc",
       "name": "The MLC",
       "maker": "The Mechanical Licensing Collective",
@@ -10676,6 +11169,45 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "overloud-thu",
+      "name": "THU",
+      "maker": "Overloud",
+      "category": "guitar-amp-tools",
+      "subcategory": "amp-sim",
+      "tags": [
+        "amp-sim",
+        "guitar",
+        "bass",
+        "cabinets"
+      ],
+      "short_description": "Guitar and bass amp, cabinet, pedal and mic modeling in one plugin and standalone app.",
+      "who_its_for": "Guitarists recording direct with a large amp collection",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "iOS"
+      ],
+      "formats": [
+        "VST",
+        "AU",
+        "AAX",
+        "Standalone"
+      ],
+      "price_type": "paid",
+      "price_note": "€299 list (€149 incl. VAT sale when checked); options from €49",
+      "license": "Proprietary",
+      "official_url": "https://overloud.com/products/thu",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-11-29",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -10831,6 +11363,42 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "wave-alchemy-triaz",
+      "name": "Triaz",
+      "maker": "Wave Alchemy",
+      "category": "drum-groove-tools",
+      "subcategory": "drum-machine",
+      "tags": [
+        "drum-machine",
+        "sequencer",
+        "polyrhythm"
+      ],
+      "short_description": "Drum machine plugin with layered samples, polyrhythmic sequencing and built-in mix tools.",
+      "who_its_for": "Beatmakers who want deep drum sequencing",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "price_type": "paid",
+      "price_note": "£119 list (£57 sale when checked); free demo",
+      "license": "Proprietary",
+      "official_url": "https://www.wavealchemy.co.uk/product/triaz/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-11-29",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -11378,6 +11946,38 @@
       "sample": false
     },
     {
+      "id": "vampr",
+      "name": "Vampr",
+      "maker": "Vampr",
+      "category": "collaboration-feedback",
+      "subcategory": "musician-networking-app",
+      "tags": [
+        "networking",
+        "collaboration",
+        "mobile"
+      ],
+      "short_description": "Phone app for finding and messaging musicians, producers and engineers to work with.",
+      "who_its_for": "Independent artists looking for collaborators",
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "formats": [],
+      "price_type": "freemium",
+      "price_note": "Free app; Vampr Pro subscription price not on maker site · UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://vampr.me/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "manley-variable-mu",
       "name": "Variable Mu",
       "maker": "Manley",
@@ -11628,6 +12228,42 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-11-18",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "yamaha-vocaloid7",
+      "name": "VOCALOID7",
+      "maker": "Yamaha",
+      "category": "vocal-tools",
+      "subcategory": "singing-synthesis",
+      "tags": [
+        "vocal-synthesis",
+        "ai-voice",
+        "singing"
+      ],
+      "short_description": "Singing-voice software that sings typed lyrics and melodies with AI voice banks.",
+      "who_its_for": "Songwriters making synthetic sung vocal tracks",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST3",
+        "AU",
+        "Standalone"
+      ],
+      "price_type": "paid",
+      "price_note": "USD 129 before tax (1 voice bank); upgrade $69 ($39 promo Nov 11–Dec 20, 2026); Lite is standalone only",
+      "license": "Proprietary",
+      "official_url": "https://www.vocaloid.com/en/vocaloid7/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-11-29",
       "confidence": "high",
       "sample": false
     },
