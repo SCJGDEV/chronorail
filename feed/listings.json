@@ -1,8 +1,8 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-12-01T03:15:00.958Z",
-  "count": 367,
+  "generated_at": "2026-12-02T03:17:03.617Z",
+  "count": 377,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
   "ranking_policy": "Order is by name. Featured, paid and affiliate status never changes order.",
@@ -2785,7 +2785,7 @@
     },
     {
       "id": "krotos-dehumaniser-2",
-      "name": "Dehumaniser",
+      "name": "Dehumaniser 2",
       "maker": "Krotos",
       "category": "field-recording-sound-design",
       "subcategory": "vocal-creature-and-monster-designer",
@@ -2810,17 +2810,17 @@
         "AAX"
       ],
       "price_type": "one-time",
-      "price_note": "",
+      "price_note": "$399 list ($79 sale when checked)",
       "license": "Proprietary",
-      "official_url": "https://www.krotos.studio/dehumaniser2/",
+      "official_url": "https://krotos.studio/dehumaniser-2",
       "affiliate_ok": false,
       "affiliate_url": "",
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "needs-recheck",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -3679,6 +3679,35 @@
       "sample": false
     },
     {
+      "id": "warm-audio-eqp-wa",
+      "name": "EQP-WA",
+      "maker": "Warm Audio",
+      "category": "outboard-processors",
+      "subcategory": "tube-equalizer",
+      "tags": [
+        "eq",
+        "tube",
+        "hardware"
+      ],
+      "short_description": "Tube program equalizer with separate low and high boost and cut controls.",
+      "who_its_for": "Mix engineers wanting a hardware tone-shaping EQ",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "MSRP $799",
+      "license": "N/A (hardware)",
+      "official_url": "https://warmaudio.com/eqp-wa",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "soundparticles-explorer",
       "name": "Explorer",
       "maker": "Sound Particles",
@@ -3788,6 +3817,35 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-11-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "zoom-f3",
+      "name": "F3",
+      "maker": "Zoom",
+      "category": "field-recording-sound-design",
+      "subcategory": "field-recorder",
+      "tags": [
+        "field-recorder",
+        "32-bit-float",
+        "hardware"
+      ],
+      "short_description": "Compact two-input 32-bit float field recorder with locking XLR inputs and USB interface mode.",
+      "who_its_for": "Sound designers recording effects and ambiences",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$299.99 (Zoom US store)",
+      "license": "N/A (hardware)",
+      "official_url": "https://zoomcorp.com/en/us/field-recorders/field-recorders/f3/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
       "confidence": "high",
       "sample": false
     },
@@ -4361,6 +4419,40 @@
       "sample": false
     },
     {
+      "id": "tascam-fr-av2",
+      "name": "FR-AV2",
+      "maker": "TASCAM",
+      "category": "field-recording-sound-design",
+      "subcategory": "field-recorder",
+      "tags": [
+        "field-recorder",
+        "32-bit-float",
+        "timecode",
+        "hardware"
+      ],
+      "short_description": "Compact two-input 32-bit float recorder with built-in timecode; also works as a USB-C audio interface.",
+      "who_its_for": "Producers recording audio for video or on location",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "iOS"
+      ],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$429 list ($399 sale when checked, TASCAM store)",
+      "license": "N/A (hardware)",
+      "official_url": "https://tascam.com/us/product/fr-av2/top",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "frescobaldi",
       "name": "Frescobaldi",
       "maker": "Frescobaldi",
@@ -4391,6 +4483,35 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-11-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "solid-state-logic-fusion",
+      "name": "Fusion",
+      "maker": "Solid State Logic",
+      "category": "outboard-processors",
+      "subcategory": "stereo-mix-bus-processor",
+      "tags": [
+        "mix-bus",
+        "analog",
+        "hardware"
+      ],
+      "short_description": "Two-rack-unit stereo analog processor with drive, EQ, high-frequency compression, stereo width and transformer stages.",
+      "who_its_for": "Hybrid-studio owners processing the mix bus",
+      "platforms": [],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "$2,699.99 at Sweetwater (checked 2026-12-01; maker lists no price)",
+      "license": "N/A (hardware)",
+      "official_url": "https://www.solidstatelogic.com/products/fusion",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
       "confidence": "high",
       "sample": false
     },
@@ -4485,8 +4606,8 @@
         "Web"
       ],
       "formats": [],
-      "price_type": "free",
-      "price_note": "$0 (optional paid supporter tiers) · UNVERIFIED",
+      "price_type": "freemium",
+      "price_note": "Free account; GS Pro $25/yr (ad-free, classifieds); Classifieds access $20/yr",
       "license": "Proprietary",
       "official_url": "https://gearspace.com/",
       "affiliate_ok": false,
@@ -4494,9 +4615,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -4685,6 +4806,35 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-11-28",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "zoom-h1essential",
+      "name": "H1essential",
+      "maker": "Zoom",
+      "category": "field-recording-sound-design",
+      "subcategory": "handheld-recorder",
+      "tags": [
+        "handheld-recorder",
+        "32-bit-float",
+        "hardware"
+      ],
+      "short_description": "Pocket stereo recorder with built-in X/Y mics and 32-bit float recording.",
+      "who_its_for": "Beginners capturing sounds, rehearsals and ideas",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$109.99 (Zoom US store)",
+      "license": "N/A (hardware)",
+      "official_url": "https://zoomcorp.com/en/us/handheld-recorders/handheld-recorders/h1essential/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
       "confidence": "high",
       "sample": false
     },
@@ -5191,8 +5341,8 @@
       "who_its_for": "Mixing/mastering engineers; untreated or compact rooms",
       "platforms": [],
       "formats": [],
-      "price_type": "one-time",
-      "price_note": "",
+      "price_type": "paid",
+      "price_note": "$949 each at Sweetwater (checked 2026-12-01; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://www.neumann.com/en-us/products/monitors/kh-120-ii",
       "affiliate_ok": false,
@@ -5200,9 +5350,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -5941,8 +6091,8 @@
         "Web"
       ],
       "formats": [],
-      "price_type": "unknown",
-      "price_note": "UNVERIFIED",
+      "price_type": "free",
+      "price_note": "Free",
       "license": "Proprietary",
       "official_url": "https://linuxmusicians.com/",
       "affiliate_ok": false,
@@ -5950,9 +6100,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "medium",
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -5979,13 +6129,12 @@
         "Web"
       ],
       "formats": [
-        "VST3",
+        "VST",
         "AU",
-        "AAX",
-        "Standalone"
+        "AAX"
       ],
       "price_type": "subscription",
-      "price_note": "$12.99/mo or $99.99/yr (Basic) / $24.99/mo or $199.99/yr (Pro) · UNVERIFIED",
+      "price_note": "$99.99/yr Basic / $199.99/yr Pro ($49.99 / $99.99 first year in Black Friday sale when checked)",
       "license": "Proprietary",
       "official_url": "https://audiomovers.com/listento/",
       "affiliate_ok": false,
@@ -5993,9 +6142,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -7049,7 +7198,7 @@
       ],
       "formats": [],
       "price_type": "free",
-      "price_note": "",
+      "price_note": "Free",
       "license": "Proprietary",
       "official_url": "https://www.modwiggler.com/",
       "affiliate_ok": false,
@@ -7057,9 +7206,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -7130,7 +7279,7 @@
         "Standalone"
       ],
       "price_type": "freemium",
-      "price_note": "Free (5 tracks/mo) / $3.99/mo Premium / $9.99/mo Pro · UNVERIFIED",
+      "price_note": "Free tier / Premium $5.99/mo or $3.33/mo billed yearly / Pro $29.99/mo or $16.66/mo billed yearly",
       "license": "Proprietary",
       "official_url": "https://moises.ai/",
       "affiliate_ok": false,
@@ -7138,9 +7287,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -7494,6 +7643,45 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "tbproaudio-mvmeter2",
+      "name": "mvMeter2",
+      "maker": "TBProAudio",
+      "category": "analysis-metering",
+      "subcategory": "level-meter",
+      "tags": [
+        "metering",
+        "vu",
+        "ppm",
+        "loudness",
+        "free"
+      ],
+      "short_description": "Free meter plugin with VU, PPM, RMS and EBU R128 loudness modes.",
+      "who_its_for": "Mixing engineers gain-staging tracks with classic analog-style metering.",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST",
+        "VST3",
+        "AAX",
+        "AU"
+      ],
+      "price_type": "free",
+      "price_note": "Free",
+      "license": "UNVERIFIED",
+      "official_url": "https://www.tbproaudio.de/products/mvmeter2",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -11275,6 +11463,38 @@
       "sample": false
     },
     {
+      "id": "steven-slate-drums-5-5",
+      "name": "Steven Slate Drums 5.5",
+      "maker": "Steven Slate Drums",
+      "category": "drum-groove-tools",
+      "subcategory": "virtual-drum-instrument",
+      "tags": [
+        "drums",
+        "sampled-drums",
+        "grooves"
+      ],
+      "short_description": "Sample-based acoustic drum instrument with mixed kits and a groove library.",
+      "who_its_for": "Producers needing realistic acoustic drum kits in a DAW.",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$119 list ($49 sale when checked); free trial · formats UNVERIFIED",
+      "license": "UNVERIFIED",
+      "official_url": "https://stevenslatedrums.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "surge-synth-team-stochas",
       "name": "Stochas",
       "maker": "Surge Synth Team",
@@ -12778,6 +12998,37 @@
       "sample": false
     },
     {
+      "id": "vcv-community",
+      "name": "VCV Community",
+      "maker": "VCV",
+      "category": "communities-forums",
+      "subcategory": "forum",
+      "tags": [
+        "forum",
+        "vcv-rack",
+        "modular"
+      ],
+      "short_description": "Official VCV Rack forum for patches, plugins, module development and announcements.",
+      "who_its_for": "Virtual modular synth users",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Free to read; posting needs a VCV account (account cost UNVERIFIED)",
+      "license": "UNVERIFIED",
+      "official_url": "https://community.vcvrack.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "vi-control",
       "name": "VI-Control",
       "maker": "VI-Control Community",
@@ -13070,6 +13321,36 @@
       "sample": false
     },
     {
+      "id": "warm-audio-wa-1b",
+      "name": "WA-1B",
+      "maker": "Warm Audio",
+      "category": "outboard-processors",
+      "subcategory": "optical-compressor",
+      "tags": [
+        "compressor",
+        "tube",
+        "optical",
+        "hardware"
+      ],
+      "short_description": "All-tube, transformer-balanced optical compressor for vocals and other sources.",
+      "who_its_for": "Vocal-focused producers adding hardware compression",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "MSRP $1,299",
+      "license": "N/A (hardware)",
+      "official_url": "https://warmaudio.com/wa-1b",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "warm-audio-wa-2a",
       "name": "WA-2A",
       "maker": "Warm Audio",
@@ -13128,6 +13409,41 @@
       "verification_status": "verified",
       "last_checked": "2026-11-23",
       "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "tracktion-waveform-pro",
+      "name": "Waveform Pro",
+      "maker": "Tracktion",
+      "category": "daws",
+      "subcategory": "daw",
+      "tags": [
+        "daw",
+        "clip-launcher",
+        "linux"
+      ],
+      "short_description": "Cross-platform DAW with clip launching and bundled instruments and effects.",
+      "who_its_for": "Producers wanting a low-cost cross-platform DAW",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [
+        "Standalone"
+      ],
+      "price_type": "one-time",
+      "price_note": "Bundles from $249; upgrades from $149; 30-day free trial",
+      "license": "UNVERIFIED",
+      "official_url": "https://www.tracktion.com/products/waveform-pro/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
