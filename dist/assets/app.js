@@ -10,14 +10,16 @@ const main = document.getElementById("main");
 function h(tag, attrs, ...kids) {
   const e = document.createElement(tag);
   if (attrs) for (const [k, v] of Object.entries(attrs)) {
-    if (v == null || v === false) continue;
+    if (v == null || v === false || k === "raw") continue;
     if (k === "class") e.className = v;
     else if (k.startsWith("on") && typeof v === "function") e.addEventListener(k.slice(2), v);
     else e.setAttribute(k, v === true ? "" : String(v));
   }
+  // Keys get the title rule unless marked raw (filter chips show data values: tags, platforms, prices).
+  const isKey = attrs && !attrs.raw && typeof attrs.class === "string" && /(^|\s)key(\s|$)/.test(attrs.class);
   for (const k of kids.flat(Infinity)) {
     if (k == null || k === false) continue;
-    e.append(k.nodeType ? k : document.createTextNode(String(k)));
+    e.append(k.nodeType ? k : document.createTextNode(isKey ? titleCase(String(k)) : String(k)));
   }
   return e;
 }
@@ -177,25 +179,27 @@ function rack(list) {
   if (!list.length) return h("div", { class: "msg" }, "No listings match. Clear a filter or try another search.");
   return h("div", { class: "rackgrid" }, list.map(plate));
 }
-/* Title rule: module titles capitalize every major word. Small words (articles, short conjunctions and
-   prepositions) stay lowercase unless first, last or after "·" / ":". Words that already contain a capital
-   or a digit (DAWs, MIDI, iOS, 404) are left as written. Keep in sync with titleCase() in scripts/build-data.mjs. */
-const SMALL_WORDS = new Set("a an the and but or nor for so yet as at by in of off on per to up via vs".split(" "));
+/* Title rule: module titles, menu items and keys (buttons) capitalize every major word. Small words (articles,
+   short conjunctions and prepositions) stay lowercase unless first, last or after "·" / ":". A particle in a
+   phrasal verb is capitalized (Sign In, Set Up). Words that already contain a capital or a digit (DAWs, MIDI,
+   iOS, 404) are left as written. Keep in sync with titleCase() in scripts/build-data.mjs. */
 function titleCase(s) {
   if (typeof s !== "string") return s;
+  const SMALL = titleCase.small || (titleCase.small = new Set("a an the and but or nor for so yet as at by in of off on per to up via vs with from into onto".split(" ")));
+  const VERBS = titleCase.verbs || (titleCase.verbs = new Set("sign log set check back opt drop".split(" ")));
   const parts = s.split(/(\s+)/);
   const words = parts.map((p, i) => i % 2 ? null : p).filter(p => p && /[A-Za-z]/.test(p));
   const last = words[words.length - 1];
-  let first = true;
+  let first = true, prev = "";
   return parts.map((p, i) => {
     if (i % 2 || !p) return p;
     if (!/[A-Za-z]/.test(p)) { if (/[·:—]$/.test(p)) first = true; return p; }
     const out = p.split("-").map((w, j) => {
       if (/[A-Z0-9]/.test(w) || !/^[a-z]/.test(w)) return w;
-      const small = SMALL_WORDS.has(w.toLowerCase()) && !first && p !== last && j === 0;
+      const small = SMALL.has(w) && !first && p !== last && j === 0 && !VERBS.has(prev);
       return small ? w : w[0].toUpperCase() + w.slice(1);
     }).join("-");
-    first = /[:]$/.test(p);
+    first = /:$/.test(p); prev = p.toLowerCase();
     return out;
   }).join("");
 }
@@ -233,12 +237,12 @@ const RACK = (() => {
 const RSTAT = { own: "Own", want: "Want", tried: "Tried" };
 function rackBtn(l, small) {
   const b = h("button", { class: "key rack-btn" + (small ? " sm" : ""), type: "button", "data-rid": l.id, "aria-pressed": RACK.has(l.id) ? "true" : "false", "aria-label": (RACK.has(l.id) ? "Remove " : "Add ") + l.name + (RACK.has(l.id) ? " from" : " to") + " my rack" },
-    RACK.has(l.id) ? "In rack" : "+ Rack");
+    RACK.has(l.id) ? "In Rack" : "+ Rack");
   b.addEventListener("click", () => {
     if (!RACK.has(l.id)) DOCK.mark(l.id);
     RACK.toggle(l.id); const on = RACK.has(l.id);
     if (on) DOCK.fly(b, l);
-    b.setAttribute("aria-pressed", on ? "true" : "false"); b.textContent = on ? "In rack" : "+ Rack";
+    b.setAttribute("aria-pressed", on ? "true" : "false"); b.textContent = on ? "In Rack" : "+ Rack";
     b.setAttribute("aria-label", (on ? "Remove " : "Add ") + l.name + (on ? " from" : " to") + " my rack");
   });
   return b;
@@ -247,7 +251,7 @@ function rackBtnSync() {
   document.querySelectorAll(".rack-btn[data-rid]").forEach(b => {
     const l = byId[b.dataset.rid]; if (!l) return; const on = RACK.has(l.id);
     if ((b.getAttribute("aria-pressed") === "true") === on) return;
-    b.setAttribute("aria-pressed", on ? "true" : "false"); b.textContent = on ? "In rack" : "+ Rack";
+    b.setAttribute("aria-pressed", on ? "true" : "false"); b.textContent = on ? "In Rack" : "+ Rack";
     b.setAttribute("aria-label", (on ? "Remove " : "Add ") + l.name + (on ? " from" : " to") + " my rack");
   });
 }
@@ -468,7 +472,7 @@ function acctNav() {
   const nav = document.querySelector(".nav"); if (!nav || !ACCT.on) return;
   let a = nav.querySelector("[data-nav=account]");
   if (!a) { a = h("a", { href: "#account", "data-nav": "account" }); nav.insertBefore(a, nav.querySelector("[data-discover]")); }
-  a.textContent = ACCT.user ? "Account" : "Sign in";
+  a.textContent = ACCT.user ? "Account" : "Sign In";
 }
 async function initAccounts() {
   const st = await api("/api/status").catch(() => null);
@@ -487,7 +491,7 @@ function account() {
   if (ACCT.user) {
     const del = h("button", { class: "key sm", type: "button" }, "Delete account");
     del.addEventListener("click", async () => {
-      if (!del.dataset.arm) { del.dataset.arm = "1"; del.textContent = "Press again to delete"; msg.textContent = "This deletes your account and synced rack. The copy in this browser stays."; return; }
+      if (!del.dataset.arm) { del.dataset.arm = "1"; del.textContent = "Press Again to Delete"; msg.textContent = "This deletes your account and synced rack. The copy in this browser stays."; return; }
       const r = await api("/api/auth/delete-user", { method: "POST", body: "{}" });
       if (r.ok) { ACCT.user = null; acctNav(); msg.textContent = "Account deleted."; go("rack"); } else msg.textContent = "Couldn't delete the account. Try again.";
     });
@@ -593,7 +597,7 @@ function filterPanel(base, opts, onChange) {
       h("div", { class: "chips" }, vals.map(([v, n]) => {
         const on = f[key].has(v);
         const txt = key === "price_type" ? (PRICE[v] || PRICE.unknown).label : v;
-        return h("button", { class: "key", type: "button", "aria-pressed": on ? "true" : "false",
+        return h("button", { class: "key", type: "button", raw: true, "aria-pressed": on ? "true" : "false",
           onclick: () => { on ? f[key].delete(v) : f[key].add(v); onChange(); } }, txt + " " + n);
       })));
   };
