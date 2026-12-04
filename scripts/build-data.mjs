@@ -80,6 +80,34 @@ function normalize(r) {
 const cats = JSON.parse(readFileSync(P("data/categories.json"), "utf8"));
 const CATS = new Map((cats.categories || cats).map(c => [c.slug, c]));
 
+// Title rule (same as titleCase() in assets/app.js): module titles capitalize every major word;
+// small words stay lowercase unless first, last or after "·" / ":"; words with a capital or digit are kept.
+const SMALL_WORDS = new Set("a an the and but or nor for so yet as at by in of off on per to up via vs with from into onto".split(" "));
+const PHRASAL_VERBS = new Set("sign log set check back opt drop".split(" "));
+function titleCase(s) {
+  const parts = s.split(/(\s+)/);
+  const words = parts.filter((p, i) => !(i % 2) && /[A-Za-z]/.test(p));
+  const last = words[words.length - 1];
+  let first = true, prev = "";
+  return parts.map((p, i) => {
+    if (i % 2 || !p) return p;
+    if (!/[A-Za-z]/.test(p)) { if (/[·:—]$/.test(p)) first = true; return p; }
+    const out = p.split("-").map((w, j) => {
+      if (/[A-Z0-9]/.test(w) || !/^[a-z]/.test(w)) return w;
+      const small = SMALL_WORDS.has(w) && !first && p !== last && j === 0 && !PHRASAL_VERBS.has(prev);
+      return small ? w : w[0].toUpperCase() + w.slice(1);
+    }).join("-");
+    first = /:$/.test(p); prev = p.toLowerCase();
+    return out;
+  }).join("");
+}
+{
+  const st = JSON.parse(readFileSync(P("data/stacks.json"), "utf8"));
+  const off = [...[...CATS.values()].map(c => ["category", c.name]), ...(st.stacks || st).map(s => ["stack", s.name])]
+    .filter(([, n]) => n && titleCase(n) !== n).map(([k, n]) => `${k} "${n}" → "${titleCase(n)}"`);
+  if (off.length) { console.error("Title rule: " + off.join("; ")); if (STRICT) process.exit(1); }
+}
+
 let doc;
 const csv = opt("--csv");
 if (csv) {
