@@ -1,7 +1,7 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-12-04T15:27:37.524Z",
+  "generated_at": "2026-12-04T16:19:37.611Z",
   "count": 377,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
@@ -269,8 +269,8 @@
         "Windows"
       ],
       "formats": [],
-      "price_type": "one-time",
-      "price_note": "$1799 · UNVERIFIED",
+      "price_type": "paid",
+      "price_note": "$1,799.00 at Sweetwater (checked 2026-12-04; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://www.cranborne-audio.com/500r8",
       "affiliate_ok": false,
@@ -278,9 +278,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-04",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -876,7 +876,7 @@
         "Standalone"
       ],
       "price_type": "freemium",
-      "price_note": "Free base app / paid full unlock IAP · UNVERIFIED",
+      "price_note": "Full-app unlock $14.99 in-app (App Store, checked 2026-12-04); base download price UNVERIFIED",
       "license": "Proprietary",
       "official_url": "https://www.moogmusic.com/products/animoog-z",
       "affiliate_ok": false,
@@ -1047,8 +1047,8 @@
       "who_its_for": "Producers expanding an interface with more preamps",
       "platforms": [],
       "formats": [],
-      "price_type": "unknown",
-      "price_note": "Dealer pricing · UNVERIFIED",
+      "price_type": "paid",
+      "price_note": "$1,199.00 list ($999.99 sale when checked) at Sweetwater (checked 2026-12-04; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://audient.com/products/mic-pres/asp800/",
       "affiliate_ok": false,
@@ -1056,9 +1056,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "medium",
+      "verification_status": "verified",
+      "last_checked": "2026-12-04",
+      "confidence": "high",
       "sample": false
     },
     {
