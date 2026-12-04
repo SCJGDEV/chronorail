@@ -23,31 +23,31 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 
 ## Categories with listings
 - DW DAWs (daws): 14
-- VI Virtual instruments (virtual-instruments): 22
-- FX Effects plugins (effects-plugins): 21
-- MD Utility & MIDI plugins (utility-midi-plugins): 11
-- SP Sample packs & libraries (sample-packs-libraries): 11
-- SM Sample managers (sample-managers): 9
-- IF Audio interfaces (audio-interfaces): 11
-- KB MIDI controllers & keyboards (midi-controllers-keyboards): 9
-- MN Monitors & headphones (monitors-headphones): 10
+- VI Virtual Instruments (virtual-instruments): 22
+- FX Effects Plugins (effects-plugins): 21
+- MD Utility & MIDI Plugins (utility-midi-plugins): 11
+- SP Sample Packs & Libraries (sample-packs-libraries): 11
+- SM Sample Managers (sample-managers): 9
+- IF Audio Interfaces (audio-interfaces): 11
+- KB MIDI Controllers & Keyboards (midi-controllers-keyboards): 9
+- MN Monitors & Headphones (monitors-headphones): 10
 - MC Microphones (microphones): 10
-- HS Hardware synths & drum machines (hardware-synths-drum-machines): 10
-- OB Outboard processors (outboard-processors): 25
-- AG AI music generation (ai-music-generation): 10
-- AS AI stems, mix & master (ai-stems-mix-master): 10
-- MX Mixing & mastering software (mixing-mastering-software): 10
-- MT Analysis & metering (analysis-metering): 14
-- ED Learning & education (learning-education): 9
-- DS Distribution & aggregators (distribution-aggregators): 11
+- HS Hardware Synths & Drum Machines (hardware-synths-drum-machines): 10
+- OB Outboard Processors (outboard-processors): 25
+- AG AI Music Generation (ai-music-generation): 10
+- AS AI Stems, Mix & Master (ai-stems-mix-master): 10
+- MX Mixing & Mastering Software (mixing-mastering-software): 10
+- MT Analysis & Metering (analysis-metering): 14
+- ED Learning & Education (learning-education): 9
+- DS Distribution & Aggregators (distribution-aggregators): 11
 - MK Marketplaces (marketplaces): 11
-- CO Collaboration & feedback (collaboration-feedback): 10
-- NT Notation & scoring (notation-scoring): 17
-- DJ Live & DJ performance (live-dj-performance): 10
-- MB Mobile music apps (mobile-music-apps): 11
-- FR Field recording & sound design (field-recording-sound-design): 16
-- PR Publishing, rights & metadata (publishing-rights-metadata): 21
-- CM Communities & forums (communities-forums): 19
-- GT Guitar & amp tools (guitar-amp-tools): 12
-- VX Vocal tools (vocal-tools): 11
-- DR Drum & groove tools (drum-groove-tools): 12
+- CO Collaboration & Feedback (collaboration-feedback): 10
+- NT Notation & Scoring (notation-scoring): 17
+- DJ Live & DJ Performance (live-dj-performance): 10
+- MB Mobile Music Apps (mobile-music-apps): 11
+- FR Field Recording & Sound Design (field-recording-sound-design): 16
+- PR Publishing, Rights & Metadata (publishing-rights-metadata): 21
+- CM Communities & Forums (communities-forums): 19
+- GT Guitar & Amp Tools (guitar-amp-tools): 12
+- VX Vocal Tools (vocal-tools): 11
+- DR Drum & Groove Tools (drum-groove-tools): 12
