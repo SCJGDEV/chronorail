@@ -4,7 +4,7 @@
     {
       "id": "zero-cost-starter",
       "code": "ST-1",
-      "name": "Zero-cost starter rack",
+      "name": "Zero-Cost Starter Rack",
       "summary": "Free or free-tier tools that cover a DAW, synths, sampled instruments and space effects.",
       "listing_ids": [
         "ardour",
@@ -20,7 +20,7 @@
     {
       "id": "home-vocal-chain",
       "code": "ST-2",
-      "name": "Home vocal chain",
+      "name": "Home Vocal Chain",
       "summary": "One path from mic to a controlled, clear vocal in a home room.",
       "listing_ids": [
         "shure-sm7b",
@@ -36,7 +36,7 @@
     {
       "id": "beatmaker-desk",
       "code": "ST-3",
-      "name": "Beatmaker desk",
+      "name": "Beatmaker Desk",
       "summary": "Pattern DAW, small controller, drum browser and texture tools for fast beat sketches.",
       "listing_ids": [
         "image-line-fl-studio",

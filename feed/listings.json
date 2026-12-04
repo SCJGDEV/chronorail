@@ -1,7 +1,7 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-11-24T03:25:26.376Z",
+  "generated_at": "2026-12-04T14:29:25.016Z",
   "count": 303,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
@@ -39,42 +39,42 @@
     },
     {
       "slug": "virtual-instruments",
-      "name": "Virtual instruments",
+      "name": "Virtual Instruments",
       "code": "VI"
     },
     {
       "slug": "effects-plugins",
-      "name": "Effects plugins",
+      "name": "Effects Plugins",
       "code": "FX"
     },
     {
       "slug": "utility-midi-plugins",
-      "name": "Utility & MIDI plugins",
+      "name": "Utility & MIDI Plugins",
       "code": "MD"
     },
     {
       "slug": "sample-packs-libraries",
-      "name": "Sample packs & libraries",
+      "name": "Sample Packs & Libraries",
       "code": "SP"
     },
     {
       "slug": "sample-managers",
-      "name": "Sample managers",
+      "name": "Sample Managers",
       "code": "SM"
     },
     {
       "slug": "audio-interfaces",
-      "name": "Audio interfaces",
+      "name": "Audio Interfaces",
       "code": "IF"
     },
     {
       "slug": "midi-controllers-keyboards",
-      "name": "MIDI controllers & keyboards",
+      "name": "MIDI Controllers & Keyboards",
       "code": "KB"
     },
     {
       "slug": "monitors-headphones",
-      "name": "Monitors & headphones",
+      "name": "Monitors & Headphones",
       "code": "MN"
     },
     {
@@ -84,42 +84,42 @@
     },
     {
       "slug": "hardware-synths-drum-machines",
-      "name": "Hardware synths & drum machines",
+      "name": "Hardware Synths & Drum Machines",
       "code": "HS"
     },
     {
       "slug": "outboard-processors",
-      "name": "Outboard processors",
+      "name": "Outboard Processors",
       "code": "OB"
     },
     {
       "slug": "ai-music-generation",
-      "name": "AI music generation",
+      "name": "AI Music Generation",
       "code": "AG"
     },
     {
       "slug": "ai-stems-mix-master",
-      "name": "AI stems, mix & master",
+      "name": "AI Stems, Mix & Master",
       "code": "AS"
     },
     {
       "slug": "mixing-mastering-software",
-      "name": "Mixing & mastering software",
+      "name": "Mixing & Mastering Software",
       "code": "MX"
     },
     {
       "slug": "analysis-metering",
-      "name": "Analysis & metering",
+      "name": "Analysis & Metering",
       "code": "MT"
     },
     {
       "slug": "learning-education",
-      "name": "Learning & education",
+      "name": "Learning & Education",
       "code": "ED"
     },
     {
       "slug": "distribution-aggregators",
-      "name": "Distribution & aggregators",
+      "name": "Distribution & Aggregators",
       "code": "DS"
     },
     {
@@ -129,52 +129,52 @@
     },
     {
       "slug": "collaboration-feedback",
-      "name": "Collaboration & feedback",
+      "name": "Collaboration & Feedback",
       "code": "CO"
     },
     {
       "slug": "notation-scoring",
-      "name": "Notation & scoring",
+      "name": "Notation & Scoring",
       "code": "NT"
     },
     {
       "slug": "live-dj-performance",
-      "name": "Live & DJ performance",
+      "name": "Live & DJ Performance",
       "code": "DJ"
     },
     {
       "slug": "mobile-music-apps",
-      "name": "Mobile music apps",
+      "name": "Mobile Music Apps",
       "code": "MB"
     },
     {
       "slug": "field-recording-sound-design",
-      "name": "Field recording & sound design",
+      "name": "Field Recording & Sound Design",
       "code": "FR"
     },
     {
       "slug": "publishing-rights-metadata",
-      "name": "Publishing, rights & metadata",
+      "name": "Publishing, Rights & Metadata",
       "code": "PR"
     },
     {
       "slug": "communities-forums",
-      "name": "Communities & forums",
+      "name": "Communities & Forums",
       "code": "CM"
     },
     {
       "slug": "guitar-amp-tools",
-      "name": "Guitar & amp tools",
+      "name": "Guitar & Amp Tools",
       "code": "GT"
     },
     {
       "slug": "vocal-tools",
-      "name": "Vocal tools",
+      "name": "Vocal Tools",
       "code": "VX"
     },
     {
       "slug": "drum-groove-tools",
-      "name": "Drum & groove tools",
+      "name": "Drum & Groove Tools",
       "code": "DR"
     }
   ],

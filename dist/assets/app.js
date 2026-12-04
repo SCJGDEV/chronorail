@@ -177,8 +177,31 @@ function rack(list) {
   if (!list.length) return h("div", { class: "msg" }, "No listings match. Clear a filter or try another search.");
   return h("div", { class: "rackgrid" }, list.map(plate));
 }
+/* Title rule: module titles capitalize every major word. Small words (articles, short conjunctions and
+   prepositions) stay lowercase unless first, last or after "·" / ":". Words that already contain a capital
+   or a digit (DAWs, MIDI, iOS, 404) are left as written. Keep in sync with titleCase() in scripts/build-data.mjs. */
+const SMALL_WORDS = new Set("a an the and but or nor for so yet as at by in of off on per to up via vs".split(" "));
+function titleCase(s) {
+  if (typeof s !== "string") return s;
+  const parts = s.split(/(\s+)/);
+  const words = parts.map((p, i) => i % 2 ? null : p).filter(p => p && /[A-Za-z]/.test(p));
+  const last = words[words.length - 1];
+  let first = true;
+  return parts.map((p, i) => {
+    if (i % 2 || !p) return p;
+    if (!/[A-Za-z]/.test(p)) { if (/[·:—]$/.test(p)) first = true; return p; }
+    const out = p.split("-").map((w, j) => {
+      if (/[A-Z0-9]/.test(w) || !/^[a-z]/.test(w)) return w;
+      const small = SMALL_WORDS.has(w.toLowerCase()) && !first && p !== last && j === 0;
+      return small ? w : w[0].toUpperCase() + w.slice(1);
+    }).join("-");
+    first = /[:]$/.test(p);
+    return out;
+  }).join("");
+}
 function unit(title, opts, ...body) {
   opts = opts || {};
+  title = titleCase(title);
   const Tag = opts.h1 ? "h1" : "h2";
   return h("section", { class: "unit", "aria-label": opts.label || title },
     h("div", { class: "rail" }, opts.code ? h("span", { class: "mid" }, opts.code) : null, h(Tag, null, title), opts.cnt != null ? h("span", { class: "cnt" }, opts.cnt) : null),
@@ -266,8 +289,8 @@ function myRack() {
     return el;
   };
   render(
-    h("section", { class: "unit", "aria-label": "My rack" },
-      h("div", { class: "rail" }, glyphChip(), h("h1", null, "My rack"), h("span", { class: "cnt" }, all.length + " MODULES")),
+    h("section", { class: "unit", "aria-label": "My Rack" },
+      h("div", { class: "rail" }, glyphChip(), h("h1", null, "My Rack"), h("span", { class: "cnt" }, all.length + " MODULES")),
       h("div", { class: "body rack-intro" },
         h("p", { style: "margin:0" }, ACCT.user ? "Tools you save sync to your account." : (ACCT.on ? ["Tools you save live in this browser. ", h("a", { href: "#account" }, "Sign in"), " to sync them across devices."] : "Tools you save live here, in this browser only. Sign-in to sync across devices is coming.")),
         all.length ? h("div", { class: "acts", style: "margin:10px 0 0" }, seg) : null,
@@ -411,8 +434,8 @@ function sharedRack(code) {
   if (!ids.length) return notFound();
   const items = ids.map(id => byId[id]);
   const msg = h("span", { class: "wl-msg", "aria-live": "polite" });
-  render(h("section", { class: "unit", "aria-label": "Shared rack" },
-    h("div", { class: "rail" }, glyphChip(), h("h1", null, "Shared rack"), h("span", { class: "cnt" }, items.length + " MODULES")),
+  render(h("section", { class: "unit", "aria-label": "Shared Rack" },
+    h("div", { class: "rail" }, glyphChip(), h("h1", null, "Shared Rack"), h("span", { class: "cnt" }, items.length + " MODULES")),
     h("div", { class: "body" }, h("p", { style: "margin:0" }, "Someone shared these tools with you. Nothing about them is stored here."),
       h("div", { class: "acts", style: "margin:10px 0 0" }, h("button", { class: "key prim", type: "button", onclick: () => { ids.forEach(RACK.add); msg.textContent = "Added " + ids.length + " to your rack."; } }, "Save all to my rack"), msg)),
     rack(items)));
@@ -494,7 +517,7 @@ function account() {
       msg.textContent = r.ok ? "Check your inbox. The link works once and expires in 10 minutes." : (r.status === 429 ? "Too many requests. Wait a few minutes and try again." : "Couldn't send the link. Try again.");
     });
   }
-  render(unit("Sign in", { h1: true, cnt: "CHRONOWARE ID" }, h("div", { class: "body signin" },
+  render(unit("Sign In", { h1: true, cnt: "CHRONOWARE ID" }, h("div", { class: "body signin" },
     h("p", { style: "margin:0" }, "Sign in to sync your rack across devices. One ChronoWare account, no password."),
     h("div", { class: "acts" }, google), email, msg,
     h("p", { class: "who", style: "margin:12px 0 0" }, "By signing in you agree to the ", h("a", { href: "#terms" }, "Terms"), " and ", h("a", { href: "#privacy" }, "Privacy notice"), "."))));
@@ -653,7 +676,7 @@ function home() {
           h("div", null, h("div", { class: "n" }, L.filter(l => l.verification_status === "verified").length), h("div", { class: "k" }, "Verified")),
           h("div", { class: "full" }, h("span", { class: "led " + (SAMPLE || UNCHECKED ? "warn" : "active"), "aria-hidden": "true" }),
             SAMPLE ? "Prototype seed. Not human-verified." : (UNCHECKED ? "AI-assisted seed. Human check pending." : "Human-curated data."), owned ? " " + owned + " SCJG-owned, labeled." : "")))),
-    unit("Category bay", { cnt: C.length + " MODULES" }, bay(counts)),
+    unit("Category Bay", { cnt: C.length + " MODULES" }, bay(counts)),
     unit("Stacks", { cnt: ST.length + " STACKS" }, stacksGrid()));
 }
 function bay(counts) {
@@ -669,14 +692,14 @@ function stacksGrid() {
   if (!ST.length) return h("div", { class: "msg" }, "No stacks yet.");
   return h("div", { class: "stacks" }, ST.map(s => h("a", { class: "plate stack", href: "#s-" + s.id },
     h("div", { class: "top", style: "display:flex;gap:8px;align-items:center" }, h("span", { class: "mid" }, s.code || "ST"), s.sample ? h("span", { class: "tag" }, "Draft") : null),
-    h("h3", null, s.name), h("p", null, s.summary),
+    h("h3", null, titleCase(s.name)), h("p", null, s.summary),
     h("span", { class: "lab" }, s.ids.filter(i => byId[i]).length + " modules"))));
 }
 
 function categories() {
   setTitle("Categories"); navCurrent("categories");
   const counts = {}; L.forEach(l => counts[l.category] = (counts[l.category] || 0) + 1);
-  render(unit("All categories", { h1: true, cnt: C.length + " MODULES" }, bay(counts)));
+  render(unit("All Categories", { h1: true, cnt: C.length + " MODULES" }, bay(counts)));
 }
 
 function category(slug) {
@@ -689,7 +712,7 @@ function category(slug) {
     render(
       h("div", { class: "crumbs" }, h("a", { href: "#categories" }, "Categories"), " / ", c.name),
       h("section", { class: "unit", "aria-label": c.name },
-        h("div", { class: "rail" }, h("span", { class: "mid" }, c.code), h("h1", null, c.name), h("span", { class: "cnt" }, res.length + " / " + base.length)),
+        h("div", { class: "rail" }, h("span", { class: "mid" }, c.code), h("h1", null, titleCase(c.name)), h("span", { class: "cnt" }, res.length + " / " + base.length)),
         base.length ? filterPanel(base, { state: f }, draw) : null,
         base.length ? rack(res) : h("div", { class: "msg" }, "No listings in this category yet. Know a tool that belongs here? ", h("a", { href: "#submit" }, "Submit it."))));
   };
@@ -706,7 +729,7 @@ function listing(id) {
   render(
     h("div", { class: "crumbs" }, h("a", { href: "#categories" }, "Categories"), " / ", h("a", { href: "#c-" + l.category }, c.name), " / ", l.name),
     h("section", { class: "unit", "aria-label": l.name },
-      h("div", { class: "rail" }, h("span", { class: "mid" }, l.mid), h("h2", null, "Module faceplate"), h("span", { class: "cnt" }, l.verification_status.toUpperCase())),
+      h("div", { class: "rail" }, h("span", { class: "mid" }, l.mid), h("h2", null, "Module Faceplate"), h("span", { class: "cnt" }, l.verification_status.toUpperCase())),
       h("div", { class: "detail" },
         h("div", null,
           h("div", { class: "plate-top" }, tile(l, true), h("div", { class: "np" }, h("h1", null, l.name), h("div", { class: "mk" }, l.maker || "Maker UNVERIFIED")), null),
@@ -732,7 +755,7 @@ function listing(id) {
             row("Last checked", l.last_checked ? fmtDate(l.last_checked) : h("span", { class: "uv" }, "Not yet checked")),
             row("Confidence", l.confidence || "—"),
             row("Listing ID", l.id)))))),
-    inStacks.length ? unit("In stacks", {}, h("div", { class: "stacks" }, inStacks.map(s => h("a", { class: "plate stack", href: "#s-" + s.id }, h("span", { class: "mid", style: "align-self:flex-start" }, s.code), h("h3", null, s.name))))) : null,
+    inStacks.length ? unit("In Stacks", {}, h("div", { class: "stacks" }, inStacks.map(s => h("a", { class: "plate stack", href: "#s-" + s.id }, h("span", { class: "mid", style: "align-self:flex-start" }, s.code), h("h3", null, titleCase(s.name)))))) : null,
     related.length ? unit("More in " + c.name, { code: c.code }, rack(related)) : null);
   setLD(jsonLD(l, c));
 }
@@ -758,7 +781,7 @@ function stack(id) {
   render(
     h("div", { class: "crumbs" }, h("a", { href: "#" }, "Home"), " / Stacks / ", s.name),
     h("section", { class: "unit", "aria-label": s.name },
-      h("div", { class: "rail" }, h("span", { class: "mid" }, s.code || "ST"), h("h1", null, s.name), h("span", { class: "cnt" }, items.length + " MODULES")),
+      h("div", { class: "rail" }, h("span", { class: "mid" }, s.code || "ST"), h("h1", null, titleCase(s.name)), h("span", { class: "cnt" }, items.length + " MODULES")),
       h("div", { class: "body" }, h("p", { style: "margin:0" }, s.summary), s.sample ? h("p", { class: "who", style: "margin:6px 0 0" }, "Draft stack: a starting point, not a recommendation yet.") : null,
         missing.length ? h("p", { class: "who uv", style: "margin:6px 0 0" }, "Missing IDs: " + missing.join(", ")) : null),
       rack(items)));
@@ -793,30 +816,30 @@ function search() {
 function about() {
   setTitle("About"); navCurrent("about");
   const P = (...t) => h("p", null, ...t);
-  render(unit("About · how listings are verified", { h1: true, cnt: "DRAFT" },
+  render(unit("About · How Listings Are Verified", { h1: true, cnt: "DRAFT" },
     h("div", { class: "prose" },
       h("span", { class: "draft" }, h("span", { class: "led warn", "aria-hidden": "true" }), "DRAFT · pending SCJG review"),
-      h("h2", null, "What this is"),
+      h("h2", null, "What This Is"),
       P(BRAND + " is a free directory of music-production tools: DAWs, plugins, sample packs, hardware, AI music tools, learning, distribution and related services. It is built and curated by " + (SITE.maker || "SCJG") + " as part of " + (SITE.family || "ChronoWare") + "."),
-      h("h2", null, "How a listing gets in"),
+      h("h2", null, "How a Listing Gets In"),
       h("ul", null,
         h("li", null, "Anyone can suggest a tool through the submit form. Suggestions start as unverified."),
         h("li", null, "Each listing is checked against the maker's official site for platforms, formats, price type and license, and the check date is shown. Checks are AI-assisted and reviewed by SCJG."),
         h("li", null, "Descriptions are short, factual and written by us. We do not copy vendor marketing or scrape sites."),
         h("li", null, "Listings not yet checked are marked unverified and show no check date."),
         h("li", null, "Anything we could not confirm is marked UNVERIFIED instead of guessed.")),
-      h("h2", null, "Status lights"),
+      h("h2", null, "Status Lights"),
       h("ul", null,
         h("li", null, h("span", { class: "led active" }), " Cyan: checked against the official site."),
         h("li", null, h("span", { class: "led good" }), " Green: free or free tier."),
         h("li", null, h("span", { class: "led warn" }), " Amber: paid, one-time or subscription."),
         h("li", null, h("span", { class: "led off" }), " Grey: unverified or unknown.")),
-      h("h2", null, "Ranking and disclosure"),
+      h("h2", null, "Ranking and Disclosure"),
       P("Lists sort by name or by most recent check. Featured, paid or affiliate status never changes order or default sort. When any of these apply, the listing is labeled Featured, Paid placement or Affiliate."),
       P("Products made by SCJG (for example ChronoStudio, ChronoRack and Lava Lava) are labeled SCJG-owned."),
       h("h2", null, "Images"),
       P("We do not show vendor logos or screenshots unless the maker gives permission. Listings use an initial tile instead."),
-      h("h2", null, "For machines"),
+      h("h2", null, "For Machines"),
       P("The full dataset is published at ", h("a", { href: SITE.feedUrl }, "/feed/listings.json"), " and summarized in ", h("a", { href: "llms.txt" }, "/llms.txt"), ". Listing pages include schema.org JSON-LD."),
       h("h2", null, "Corrections"),
       P("Spot something wrong? Use the submit form with the listing ID. Planned contact: " + (SITE.contact || "") + " (not yet live)."))));
@@ -914,7 +937,7 @@ function submit() {
         h("div", { class: "acts", style: "margin:0" }, h("button", { class: "key prim", type: "submit" }, SITE.submitEndpoint ? "Send for review" : "Check submission"), copyBtn), status)),
     h("div", null, h("span", { class: "lab" }, "Payload preview"), h("div", { style: "height:6px" }), pre,
       h("p", { class: "who", style: "margin:8px 0 0" }, SITE.submitEndpoint ? "This JSON is sent to the review queue." : "No endpoint configured. Submissions are previewed, not sent.")));
-  render(unit("Submit a listing", { h1: true, cnt: SITE.submitEndpoint ? "LIVE" : "PREVIEW ONLY" },
+  render(unit("Submit a Listing", { h1: true, cnt: SITE.submitEndpoint ? "LIVE" : "PREVIEW ONLY" },
     h("div", { class: "body", style: "padding-bottom:0" }, h("p", { style: "margin:0;color:var(--legend-dim)" }, "Suggest a tool for the directory. Every submission starts unverified and is checked by a person before it appears.")),
     form));
   update();
@@ -922,7 +945,7 @@ function submit() {
 
 function notFound() {
   setTitle("Not found"); navCurrent("");
-  render(unit("404 · module not found", { h1: true, code: "ERR" },
+  render(unit("404 · Module Not Found", { h1: true, code: "ERR" },
     h("div", { class: "body" }, h("p", { style: "margin:0 0 12px" }, h("span", { class: "led err", "aria-hidden": "true" }), " That page or listing isn't in the rack."),
       h("div", { class: "acts" }, h("a", { class: "key prim", href: "#" }, "Home"), h("a", { class: "key", href: "#search" }, "Search"), h("button", { class: "key", type: "button", onclick: discover }, "Discover")))));
 }
@@ -988,7 +1011,7 @@ load().then(() => {
   route();
 }).catch(err => {
   console.error(err);
-  render(unit("Data unavailable", { code: "ERR" }, h("div", { class: "msg" }, "Couldn't load the listings data (" + err.message + "). If you opened index.html from disk, serve the folder instead: see README.")));
+  render(unit("Data Unavailable", { code: "ERR" }, h("div", { class: "msg" }, "Couldn't load the listings data (" + err.message + "). If you opened index.html from disk, serve the folder instead: see README.")));
 });
 
 /* offline cache: optional, ignored where service workers aren't allowed */
