@@ -9987,8 +9987,8 @@
       "who_its_for": "Studios tracking vocals and acoustic instruments",
       "platforms": [],
       "formats": [],
-      "price_type": "one-time",
-      "price_note": "",
+      "price_type": "paid",
+      "price_note": "$3,999.00 at Sweetwater (checked 2026-12-03; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://rupertneve.com/products/shelford-channel",
       "affiliate_ok": false,
@@ -9996,9 +9996,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-03",
+      "confidence": "high",
       "sample": false
     },
     {
