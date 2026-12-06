@@ -2452,6 +2452,42 @@
       "sample": false
     },
     {
+      "id": "curate",
+      "name": "Curate",
+      "maker": "Curate Software",
+      "category": "sample-managers",
+      "subcategory": "sample-browser",
+      "tags": [
+        "sample-manager",
+        "auto-tagging",
+        "search",
+        "linux"
+      ],
+      "short_description": "Desktop sample manager that auto-tags your library and finds sounds from plain-language descriptions.",
+      "who_its_for": "Producers with large sample libraries, including Linux users",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [
+        "Standalone"
+      ],
+      "price_type": "one-time",
+      "price_note": "Free demo (up to 150 samples, 1 library); Full License €69.99 one-time (excl. VAT); USD price UNVERIFIED",
+      "license": "UNVERIFIED",
+      "official_url": "https://www.curatesamples.com/features",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "cycling-74-forum",
       "name": "Cycling '74 Forum",
       "maker": "Cycling '74",
@@ -2473,6 +2509,38 @@
       "price_note": "Readable without sign-in; no fees shown · UNVERIFIED",
       "license": "N/A (service)",
       "official_url": "https://cycling74.com/forums",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "cymatics",
+      "name": "Cymatics",
+      "maker": "Cymatics",
+      "category": "sample-packs-libraries",
+      "subcategory": "sample-pack-store",
+      "tags": [
+        "sample-packs",
+        "loops",
+        "midi",
+        "free-downloads"
+      ],
+      "short_description": "Royalty-free melody loops, drum and MIDI packs, with a free downloads section.",
+      "who_its_for": "Trap, hip-hop and EDM producers starting beats from melody loops and drums",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "varies",
+      "price_note": "Free downloads; paid packs and plugins, prices vary by product",
+      "license": "UNVERIFIED",
+      "official_url": "https://cymatics.fm/",
       "affiliate_ok": false,
       "affiliate_url": "",
       "featured": false,
@@ -3531,6 +3599,39 @@
       "sample": false
     },
     {
+      "id": "audient-evo-16",
+      "name": "EVO 16",
+      "maker": "Audient",
+      "category": "audio-interfaces",
+      "subcategory": "usb-audio-interface",
+      "tags": [
+        "audio-interface",
+        "usb",
+        "multichannel",
+        "auto-gain"
+      ],
+      "short_description": "24-in/24-out USB interface with eight auto-gain mic preamps for recording full bands and drums.",
+      "who_its_for": "Self-recording bands and drummers needing many mic inputs at once",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "$674.99 list ($548.95 sale when checked) at Sweetwater (checked 2026-12-06; maker lists no price)",
+      "license": "N/A (hardware)",
+      "official_url": "https://audient.com/products/audio-interfaces/evo-16/overview/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "soundparticles-explorer",
       "name": "Explorer",
       "maker": "Sound Particles",
@@ -4483,6 +4584,38 @@
       "sample": false
     },
     {
+      "id": "ghosthack",
+      "name": "Ghosthack",
+      "maker": "Ghosthack Audio",
+      "category": "sample-packs-libraries",
+      "subcategory": "sample-pack-store",
+      "tags": [
+        "sample-packs",
+        "loops",
+        "one-shots",
+        "royalty-free"
+      ],
+      "short_description": "Royalty-free sample packs and bundles for electronic, cinematic and hip-hop producers.",
+      "who_its_for": "Electronic and cinematic producers wanting curated, royalty-free loops and one-shots",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "varies",
+      "price_note": "Paid packs, one-time payment, no subscription; prices vary by pack",
+      "license": "N/A (service)",
+      "official_url": "https://www.ghosthack.de/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "auburn-sounds-graillon-3",
       "name": "Graillon 3",
       "maker": "Auburn Sounds",
@@ -4687,6 +4820,35 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-11-24",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "sennheiser-hd-490-pro",
+      "name": "HD 490 PRO",
+      "maker": "Sennheiser",
+      "category": "monitors-headphones",
+      "subcategory": "open-back-studio-headphones",
+      "tags": [
+        "headphones",
+        "open-back",
+        "mixing"
+      ],
+      "short_description": "Open-back wired studio headphones with two swappable ear pad sets for mixing and producing.",
+      "who_its_for": "Producers and engineers mixing and mastering on headphones",
+      "platforms": [],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "$429.00 list ($349.00 sale when checked) (Sennheiser US store)",
+      "license": "N/A (hardware)",
+      "official_url": "https://www.sennheiser.com/en-us/catalog/products/headphones/hd-490-pro/hd-490-pro-700286",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
       "confidence": "high",
       "sample": false
     },
@@ -4926,6 +5088,65 @@
       "verification_status": "verified",
       "last_checked": "2026-11-06",
       "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "ik-multimedia-iloud-micro-monitor-pro",
+      "name": "iLoud Micro Monitor Pro",
+      "maker": "IK Multimedia",
+      "category": "monitors-headphones",
+      "subcategory": "compact-studio-monitor",
+      "tags": [
+        "studio-monitor",
+        "compact",
+        "room-calibration"
+      ],
+      "short_description": "Palm-sized studio monitor with built-in ARC X room calibration for small desks and travel.",
+      "who_its_for": "Producers and engineers needing accurate monitoring in small or untreated rooms",
+      "platforms": [],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "$299.99 list ($249.99 sale when checked), single, excl. tax",
+      "license": "N/A (hardware)",
+      "official_url": "https://ikmultimedia.com/en-us/products/iloudmmpro",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "nektar-impact-lx-mk3",
+      "name": "Impact LX mk3",
+      "maker": "Nektar",
+      "category": "midi-controllers-keyboards",
+      "subcategory": "usb-midi-keyboard",
+      "tags": [
+        "midi-keyboard",
+        "usb-c",
+        "daw-integration",
+        "nks"
+      ],
+      "short_description": "USB-C MIDI keyboard line in 25 to 88 keys with deep DAW integration and NKS support.",
+      "who_its_for": "Producers wanting hands-on DAW control from a keyboard",
+      "platforms": [],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "LX25 $129.99 / LX49 $199.99 / LX61 $229.99 / LX88 $339.99 at Sweetwater (checked 2026-12-06; maker lists no price)",
+      "license": "N/A (hardware)",
+      "official_url": "https://nektartech.com/products/impact-lxmk3/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -5728,6 +5949,36 @@
       "sample": false
     },
     {
+      "id": "novation-launchpad-x",
+      "name": "Launchpad X",
+      "maker": "Novation",
+      "category": "midi-controllers-keyboards",
+      "subcategory": "grid-controller",
+      "tags": [
+        "grid",
+        "pads",
+        "clip-launching",
+        "ableton"
+      ],
+      "short_description": "64-pad RGB grid controller for launching clips and playing instruments.",
+      "who_its_for": "Ableton Live and Logic Pro users who perform or sketch with pads",
+      "platforms": [],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "$219.99 list ($169.99 sale when checked) (Novation US store)",
+      "license": "N/A (hardware)",
+      "official_url": "https://novationmusic.com/products/launchpad-x",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "audeze-lcd-x",
       "name": "LCD-X",
       "maker": "Audeze",
@@ -5756,6 +6007,35 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-11-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "lewitt-lct-440-pure",
+      "name": "LCT 440 PURE",
+      "maker": "LEWITT",
+      "category": "microphones",
+      "subcategory": "large-diaphragm-condenser",
+      "tags": [
+        "condenser",
+        "cardioid",
+        "vocals"
+      ],
+      "short_description": "Large-diaphragm cardioid condenser mic for vocals, podcasts and instruments.",
+      "who_its_for": "Home-studio vocalists and instrumentalists wanting studio condenser sound on a budget",
+      "platforms": [],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "$299 single; $599 stereo pair",
+      "license": "N/A (hardware)",
+      "official_url": "https://lewitt-audio.com/microphones/lct-recording/lct-440-pure",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
       "confidence": "high",
       "sample": false
     },
@@ -6182,6 +6462,37 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "loudly",
+      "name": "Loudly",
+      "maker": "Loudly",
+      "category": "ai-music-generation",
+      "subcategory": "text-to-music",
+      "tags": [
+        "ai-music",
+        "royalty-free",
+        "text-to-music"
+      ],
+      "short_description": "Web generator that makes royalty-free songs and instrumentals from text prompts.",
+      "who_its_for": "Video, podcast, and game creators needing licensed background music fast",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "freemium",
+      "price_note": "Free (non-commercial); Personal $8/mo billed annually ($96/yr); Pro $24/mo billed annually ($288/yr)",
+      "license": "N/A (service)",
+      "official_url": "https://loudly.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -8378,6 +8689,43 @@
       "sample": false
     },
     {
+      "id": "pibox",
+      "name": "Pibox",
+      "maker": "Pibox",
+      "category": "collaboration-feedback",
+      "subcategory": "mix-review",
+      "tags": [
+        "client-review",
+        "timestamped-notes",
+        "daw-plugin"
+      ],
+      "short_description": "Share mixes by link and collect time-stamped client notes, with a DAW plugin.",
+      "who_its_for": "Mix and mastering engineers and studios sending work for client approval",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "iOS",
+        "Web"
+      ],
+      "formats": [
+        "VST3",
+        "AAX"
+      ],
+      "price_type": "freemium",
+      "price_note": "Free; Pro $8/user/mo billed annually ($10 monthly); Team $16/user/mo billed annually ($20 monthly); Enterprise custom",
+      "license": "N/A (service)",
+      "official_url": "https://pibox.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "arturia-pigments",
       "name": "Pigments",
       "maker": "Arturia",
@@ -9540,6 +9888,102 @@
       "sample": false
     },
     {
+      "id": "roland-s-1-tweak-synth",
+      "name": "S-1 Tweak Synthesizer",
+      "maker": "Roland",
+      "category": "hardware-synths-drum-machines",
+      "subcategory": "compact-polysynth",
+      "tags": [
+        "aira-compact",
+        "polysynth",
+        "sequencer",
+        "portable"
+      ],
+      "short_description": "Pocket four-voice synth module with a built-in sequencer, part of Roland's AIRA Compact line.",
+      "who_its_for": "Beginners and traveling producers wanting classic SH-101 sounds in a pocket synth",
+      "platforms": [],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "$213.81 sale at Sweetwater (checked 2026-12-06; maker lists no price)",
+      "license": "N/A (hardware)",
+      "official_url": "https://www.roland.com/us/products/s-1/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "sample",
+      "name": "Sample",
+      "maker": "Sample",
+      "category": "sample-managers",
+      "subcategory": "sample-browser",
+      "tags": [
+        "sample-manager",
+        "sound-search",
+        "offline"
+      ],
+      "short_description": "Desktop app that finds sounds in your own library from plain-English descriptions, offline.",
+      "who_its_for": "Producers and sound designers with large sample libraries",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "Standalone"
+      ],
+      "price_type": "one-time",
+      "price_note": "$179 one-time; 14-day money-back guarantee",
+      "license": "UNVERIFIED",
+      "official_url": "https://sample.audio/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "feathered-sample-vault",
+      "name": "Sample Vault",
+      "maker": "Feathered",
+      "category": "sample-managers",
+      "subcategory": "sample-browser",
+      "tags": [
+        "sample-manager",
+        "sound-search",
+        "subscription"
+      ],
+      "short_description": "Sample browser that searches your own library by how sounds sound, not just file names.",
+      "who_its_for": "Producers whose libraries have outgrown filenames and folders",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [],
+      "price_type": "freemium",
+      "price_note": "Free Demo Room; Home Studio $90/yr billed yearly ($108/yr paid monthly); Professional Suite $290/yr ($348/yr paid monthly); Lifetime $199 (3 devices, desktop only)",
+      "license": "UNVERIFIED",
+      "official_url": "https://samplevault.ai/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "samply",
       "name": "Samply",
       "maker": "Samply",
@@ -10324,6 +10768,37 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-11-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "sonic-academy",
+      "name": "Sonic Academy",
+      "maker": "Sonic Academy",
+      "category": "learning-education",
+      "subcategory": "video-courses",
+      "tags": [
+        "courses",
+        "dance-music",
+        "subscription"
+      ],
+      "short_description": "Subscription library of dance-music production video courses.",
+      "who_its_for": "Electronic producers learning arrangement, sound design, and mixing step by step",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "subscription",
+      "price_note": "$18.17/mo list ($10.91 sale when checked); $129.90/yr list ($77.93 sale when checked)",
+      "license": "N/A (service)",
+      "official_url": "https://sonicacademy.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
       "confidence": "high",
       "sample": false
     },
@@ -11455,6 +11930,43 @@
       "sample": false
     },
     {
+      "id": "warmplace-sunvox",
+      "name": "SunVox",
+      "maker": "WarmPlace",
+      "category": "mobile-music-apps",
+      "subcategory": "modular-tracker",
+      "tags": [
+        "tracker",
+        "modular-synth",
+        "cross-platform"
+      ],
+      "short_description": "Modular synth with a pattern tracker sequencer that runs on desktop and mobile.",
+      "who_its_for": "Tracker fans and mobile producers wanting a full synth studio anywhere",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "iOS",
+        "Android"
+      ],
+      "formats": [
+        "AU"
+      ],
+      "price_type": "varies",
+      "price_note": "Free on desktop; paid on iOS and Android (amount UNVERIFIED)",
+      "license": "UNVERIFIED",
+      "official_url": "https://warmplace.ru/soft/sunvox/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "toontrack-superior-drummer-3",
       "name": "Superior Drummer",
       "maker": "Toontrack",
@@ -12024,6 +12536,39 @@
       "sample": false
     },
     {
+      "id": "soundgym-tonegym",
+      "name": "ToneGym",
+      "maker": "SoundGym LTD",
+      "category": "learning-education",
+      "subcategory": "ear-training",
+      "tags": [
+        "ear-training",
+        "games",
+        "practice"
+      ],
+      "short_description": "Ear-training platform with daily workouts for intervals, chords and rhythm.",
+      "who_its_for": "Musicians and producers building interval, chord, and rhythm recognition",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "formats": [],
+      "price_type": "freemium",
+      "price_note": "Free tier; ToneGym Pro price UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://tonegym.co/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "stl-tones-tonehub",
       "name": "ToneHub",
       "maker": "STL Tones",
@@ -12101,6 +12646,39 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "too-lost",
+      "name": "Too Lost",
+      "maker": "Too Lost",
+      "category": "distribution-aggregators",
+      "subcategory": "digital-distributor",
+      "tags": [
+        "distribution",
+        "unlimited-releases",
+        "royalties"
+      ],
+      "short_description": "Distributor for unlimited releases; subscribers keep 100% of royalties, free accounts keep 85%.",
+      "who_its_for": "Independent artists and small labels releasing often on a tight budget",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "formats": [],
+      "price_type": "subscription",
+      "price_note": "Artists $2.99/mo or $19.99/yr; Label $5.99/mo or $35.99/yr; Collaborator free",
+      "license": "N/A (service)",
+      "official_url": "https://toolost.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -12315,6 +12893,36 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-11-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "dreadbox-typhon",
+      "name": "Typhon",
+      "maker": "Dreadbox",
+      "category": "hardware-synths-drum-machines",
+      "subcategory": "desktop-analog-monosynth",
+      "tags": [
+        "analog",
+        "monosynth",
+        "sequencer",
+        "usb-powered"
+      ],
+      "short_description": "USB-powered analog monosynth with 256 presets, a 32-note sequencer and an external audio input.",
+      "who_its_for": "Sound designers and synth players wanting hands-on analog bass and leads",
+      "platforms": [],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "€371.00 excl. VAT (Dreadbox shop); USD price UNVERIFIED",
+      "license": "N/A (hardware)",
+      "official_url": "https://www.dreadbox-fx.com/typhon/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
       "confidence": "high",
       "sample": false
     },
@@ -13109,6 +13717,41 @@
       "verification_status": "verified",
       "last_checked": "2026-11-29",
       "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "resonant-cavity-voloco",
+      "name": "Voloco",
+      "maker": "Resonant Cavity",
+      "category": "vocal-tools",
+      "subcategory": "vocal-processor",
+      "tags": [
+        "vocals",
+        "auto-tune",
+        "harmony",
+        "presets"
+      ],
+      "short_description": "Vocal processor with pitch correction, harmonies and effects, as an app and a DAW plugin.",
+      "who_its_for": "Singers, rappers and creators recording polished vocals on a phone or in a DAW",
+      "platforms": [],
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX",
+        "Standalone"
+      ],
+      "price_type": "subscription",
+      "price_note": "Voloco Producer plugin: $14.99/mo, or $179.99/yr list ($99.99/yr sale when checked); 14-day free trial; Voloco Performer free",
+      "license": "UNVERIFIED",
+      "official_url": "https://voloco.com/plugin.html",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
