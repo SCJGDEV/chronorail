@@ -1,8 +1,8 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-12-06T19:21:27.627Z",
-  "count": 397,
+  "generated_at": "2026-12-07T03:16:33.208Z",
+  "count": 419,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
   "ranking_policy": "Order is by name. Featured, paid and affiliate status never changes order.",
@@ -249,6 +249,36 @@
       "sample": false
     },
     {
+      "id": "api-2500-stereo-bus-compressor",
+      "name": "2500+ Stereo Bus Compressor",
+      "maker": "API (Automated Processes, Inc.)",
+      "category": "outboard-processors",
+      "subcategory": "bus-compressor",
+      "tags": [
+        "compressor",
+        "vca",
+        "stereo-bus",
+        "hardware"
+      ],
+      "short_description": "Two-channel rack VCA compressor for the mix bus, with feedback or feed-forward modes and a blend control.",
+      "who_its_for": "Mix engineers with a hybrid rack",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$3,295.00 (maker site; sold through dealers)",
+      "license": "N/A (hardware)",
+      "official_url": "https://apiaudio.com/product/2500-stereo-bus-compressor/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "cranborne-audio-500r8",
       "name": "500R8",
       "maker": "Cranborne Audio",
@@ -343,6 +373,36 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "lindell-audio-7x-500",
+      "name": "7X-500",
+      "maker": "Lindell Audio",
+      "category": "outboard-processors",
+      "subcategory": "500-series-compressor",
+      "tags": [
+        "compressor",
+        "fet",
+        "500-series",
+        "hardware"
+      ],
+      "short_description": "Single-channel 500-series FET compressor with a parallel mix knob and sidechain high-pass.",
+      "who_its_for": "500-series rack owners",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "US price $299",
+      "license": "N/A (hardware)",
+      "official_url": "https://lindellaudio.com/en/products/7x-500",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -925,6 +985,38 @@
       "sample": false
     },
     {
+      "id": "apra-amcos",
+      "name": "APRA AMCOS",
+      "maker": "APRA AMCOS",
+      "category": "publishing-rights-metadata",
+      "subcategory": "performing-rights-organization",
+      "tags": [
+        "pro",
+        "performance-royalties",
+        "mechanical-royalties",
+        "songwriters"
+      ],
+      "short_description": "Collects performance and mechanical royalties for songwriters in Australia and New Zealand.",
+      "who_its_for": "Songwriters in Australia and New Zealand",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Free to join as a writer (apply via online portal)",
+      "license": "N/A (service)",
+      "official_url": "https://www.apraamcos.com.au/music-creators/join-as-a-writer",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "ardour",
       "name": "Ardour",
       "maker": "Ardour Community",
@@ -1370,6 +1462,38 @@
       "sample": false
     },
     {
+      "id": "roex-automix",
+      "name": "Automix (RoEx)",
+      "maker": "RoEx",
+      "category": "mixing-mastering-software",
+      "subcategory": "online-mixing",
+      "tags": [
+        "mixing",
+        "mastering",
+        "stems",
+        "online"
+      ],
+      "short_description": "Online service that mixes uploaded stems and masters the result.",
+      "who_its_for": "Songwriters and home producers wanting a finished mix without hiring an engineer",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "freemium",
+      "price_note": "Starter free ($7.99 per download); Pro $24.99/mo or $149.99/yr; desktop app in beta (OS UNVERIFIED)",
+      "license": "N/A (service)",
+      "official_url": "https://automix.roexaudio.com/pricing",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "antares-auto-tune-pro-11",
       "name": "AutoTune Pro 11",
       "maker": "Antares Audio Technologies",
@@ -1437,6 +1561,36 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "black-lion-audio-b173-mkii",
+      "name": "B173 mkII",
+      "maker": "Black Lion Audio",
+      "category": "outboard-processors",
+      "subcategory": "mic-preamp",
+      "tags": [
+        "preamp",
+        "di",
+        "transformer",
+        "hardware"
+      ],
+      "short_description": "Half-rack single-channel mic and DI preamp with transformer colour.",
+      "who_its_for": "Home recordists upgrading from interface preamps",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "US price $449",
+      "license": "N/A (hardware)",
+      "official_url": "https://blacklionaudio.com/en/products/b173-mkii",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -3180,6 +3334,38 @@
       "sample": false
     },
     {
+      "id": "hercules-djuced",
+      "name": "DJUCED",
+      "maker": "Hercules",
+      "category": "live-dj-performance",
+      "subcategory": "dj-software",
+      "tags": [
+        "dj",
+        "stems",
+        "beginner"
+      ],
+      "short_description": "Four-deck DJ software with built-in lessons and stem separation.",
+      "who_its_for": "Beginner DJs on Hercules controllers and DJs wanting a low-cost setup",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [],
+      "price_type": "freemium",
+      "price_note": "Free with a Hercules controller; PRO €89.99 one-time; PRO+ €5.99/mo; USD price UNVERIFIED",
+      "license": "Proprietary",
+      "official_url": "https://www.djuced.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "steinberg-dorico",
       "name": "Dorico",
       "maker": "Steinberg",
@@ -3987,6 +4173,36 @@
       "sample": false
     },
     {
+      "id": "zoom-f8n-pro",
+      "name": "F8n Pro",
+      "maker": "Zoom",
+      "category": "field-recording-sound-design",
+      "subcategory": "field-recorder",
+      "tags": [
+        "field-recorder",
+        "32-bit-float",
+        "8-input",
+        "hardware"
+      ],
+      "short_description": "Eight-input field recorder with dual A/D converters, 32-bit float and ambisonic support.",
+      "who_its_for": "Location sound and multi-mic field sessions",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$699.99 (Zoom US store)",
+      "license": "N/A (hardware)",
+      "official_url": "https://zoomcorp.com/en/us/field-recorders/field-recorders/f8n-pro/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "fabfilter-pro-c-2",
       "name": "FabFilter Pro-C 3",
       "maker": "FabFilter",
@@ -4024,6 +4240,44 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-11-16",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "fabfilter-pro-l-2",
+      "name": "FabFilter Pro-L 2",
+      "maker": "FabFilter",
+      "category": "mixing-mastering-software",
+      "subcategory": "limiter",
+      "tags": [
+        "limiter",
+        "true-peak",
+        "loudness",
+        "mastering"
+      ],
+      "short_description": "True-peak limiter with eight algorithms and loudness metering for final masters.",
+      "who_its_for": "Mixing and mastering engineers finishing tracks for streaming release",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX",
+        "CLAP"
+      ],
+      "price_type": "one-time",
+      "price_note": "$199",
+      "license": "Proprietary",
+      "official_url": "https://www.fabfilter.com/products/pro-l-2-limiter-plug-in",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
       "confidence": "high",
       "sample": false
     },
@@ -4972,6 +5226,36 @@
       "sample": false
     },
     {
+      "id": "zoom-h4essential",
+      "name": "H4essential",
+      "maker": "Zoom",
+      "category": "field-recording-sound-design",
+      "subcategory": "handheld-recorder",
+      "tags": [
+        "handheld-recorder",
+        "32-bit-float",
+        "xy-mics",
+        "hardware"
+      ],
+      "short_description": "Four-track handheld recorder with X/Y mics, two XLR/TRS inputs and 32-bit float recording.",
+      "who_its_for": "Sound designers and podcasters on a budget",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$219.99 (Zoom US store)",
+      "license": "N/A (hardware)",
+      "official_url": "https://zoomcorp.com/en/us/handheld-recorders/handheld-recorders/h4essential/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "zoom-h6essential",
       "name": "H6essential",
       "maker": "Zoom",
@@ -4997,6 +5281,36 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-11-24",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "heritage-audio-ha-609a",
+      "name": "HA-609A",
+      "maker": "Heritage Audio",
+      "category": "outboard-processors",
+      "subcategory": "bus-compressor",
+      "tags": [
+        "compressor",
+        "diode-bridge",
+        "stereo",
+        "hardware"
+      ],
+      "short_description": "Dual-channel Class A diode-bridge compressor/limiter with a fast attack option.",
+      "who_its_for": "Producers building a hardware mix chain",
+      "platforms": [],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "$2,199.00 at Sweetwater (checked 2026-12-06; maker lists no price)",
+      "license": "N/A (hardware)",
+      "official_url": "https://heritageaudio.com/ha-609a/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
       "confidence": "high",
       "sample": false
     },
@@ -6016,6 +6330,43 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "landr-composer",
+      "name": "LANDR Composer",
+      "maker": "LANDR",
+      "category": "ai-music-generation",
+      "subcategory": "midi-generator",
+      "tags": [
+        "midi",
+        "chords",
+        "melody",
+        "plugin"
+      ],
+      "short_description": "Plugin that drafts chords, basslines, melodies and arpeggios as editable MIDI.",
+      "who_its_for": "Producers stuck on harmony who want editable MIDI starting points",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "price_type": "subscription",
+      "price_note": "Included with LANDR Studio from $8.25/mo; standalone price UNVERIFIED",
+      "license": "Proprietary",
+      "official_url": "https://landr.com/plugins/landr-composer/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -8224,6 +8575,35 @@
       "sample": false
     },
     {
+      "id": "nkoda",
+      "name": "nkoda",
+      "maker": "nkoda",
+      "category": "notation-scoring",
+      "subcategory": "sheet-music-library",
+      "tags": [
+        "sheet-music",
+        "subscription",
+        "scores"
+      ],
+      "short_description": "Subscription app for licensed digital sheet music from publishers.",
+      "who_its_for": "Players and arrangers who read scores",
+      "platforms": [],
+      "formats": [],
+      "price_type": "subscription",
+      "price_note": "$14.99/mo or $149.99/yr, 7-day free trial; platforms UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://www.nkoda.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "noteflight",
       "name": "Noteflight",
       "maker": "Hal Leonard",
@@ -9136,6 +9516,44 @@
       "sample": false
     },
     {
+      "id": "u-he-podolski",
+      "name": "Podolski",
+      "maker": "u-he",
+      "category": "virtual-instruments",
+      "subcategory": "virtual-analog-synth",
+      "tags": [
+        "synth",
+        "free",
+        "virtual-analog",
+        "linux"
+      ],
+      "short_description": "Free single-oscillator virtual analog synth that is light on CPU.",
+      "who_its_for": "Beginners and Linux producers",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "price_type": "free",
+      "price_note": "Free (no serial number needed); Linux in beta; no AAX on Mac for now",
+      "license": "Proprietary",
+      "official_url": "https://u-he.com/products/podolski/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "arturia-polybrute-12",
       "name": "PolyBrute 12",
       "maker": "Arturia",
@@ -9168,6 +9586,36 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "tascam-portacapture-x6",
+      "name": "Portacapture X6",
+      "maker": "TASCAM",
+      "category": "field-recording-sound-design",
+      "subcategory": "portable-recorder",
+      "tags": [
+        "recorder",
+        "32-bit-float",
+        "usb-interface",
+        "hardware"
+      ],
+      "short_description": "Six-track 32-bit float portable recorder that also works as a USB audio interface.",
+      "who_its_for": "Field recordists who also record at home",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$499.00 list ($349.00 sale when checked, TASCAM store)",
+      "license": "N/A (hardware)",
+      "official_url": "https://tascam.com/us/product/portacapture_x6/top",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -9371,6 +9819,36 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "prs-for-music",
+      "name": "PRS for Music",
+      "maker": "PRS for Music",
+      "category": "publishing-rights-metadata",
+      "subcategory": "performing-rights-organization",
+      "tags": [
+        "pro",
+        "performance-royalties",
+        "songwriters",
+        "uk"
+      ],
+      "short_description": "UK collecting society that licenses music use and pays royalties to members.",
+      "who_its_for": "UK songwriters and composers",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "One-off £100 writer joining fee; MCPS joining fee UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://www.prsformusic.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -10884,6 +11362,36 @@
       "sample": false
     },
     {
+      "id": "socan",
+      "name": "SOCAN",
+      "maker": "SOCAN",
+      "category": "publishing-rights-metadata",
+      "subcategory": "performing-rights-organization",
+      "tags": [
+        "pro",
+        "performance-royalties",
+        "songwriters",
+        "canada"
+      ],
+      "short_description": "Canadian performing-rights organization that licenses music use and pays writers and publishers.",
+      "who_its_for": "Canadian songwriters and composers",
+      "platforms": [],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Free to join (no membership fee)",
+      "license": "N/A (service)",
+      "official_url": "https://www.socan.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "harry-fox-agency-songfile",
       "name": "Songfile",
       "maker": "The Harry Fox Agency",
@@ -10904,6 +11412,39 @@
       "price_note": "Fee not on home page · UNVERIFIED",
       "license": "N/A (service)",
       "official_url": "https://songfile.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "songsterr",
+      "name": "Songsterr",
+      "maker": "Songsterr",
+      "category": "notation-scoring",
+      "subcategory": "guitar-tabs",
+      "tags": [
+        "tabs",
+        "guitar",
+        "playback"
+      ],
+      "short_description": "Searchable guitar tab site with rhythm notation and synced playback.",
+      "who_its_for": "Guitarists learning or transcribing parts",
+      "platforms": [
+        "Web",
+        "iOS",
+        "Android"
+      ],
+      "formats": [],
+      "price_type": "freemium",
+      "price_note": "Tabs free on web; Songsterr Plus monthly subscription (price UNVERIFIED)",
+      "license": "N/A (service)",
+      "official_url": "https://www.songsterr.com/",
       "affiliate_ok": false,
       "affiliate_url": "",
       "featured": false,
@@ -11716,6 +12257,41 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "splitter-ai",
+      "name": "Splitter.ai",
+      "maker": "Splitter.ai",
+      "category": "ai-stems-mix-master",
+      "subcategory": "stem-separation",
+      "tags": [
+        "stems",
+        "vocal-removal",
+        "online"
+      ],
+      "short_description": "Splits a song into vocals, drums, bass, piano and other stems.",
+      "who_its_for": "DJs, remixers and singers needing quick acapellas or backing tracks",
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "iOS",
+        "Android"
+      ],
+      "formats": [],
+      "price_type": "freemium",
+      "price_note": "Free (5-stem model); Splitter PRO price UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://splitter.ai/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -12603,6 +13179,42 @@
       "verification_status": "verified",
       "last_checked": "2026-11-29",
       "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "tenacity",
+      "name": "Tenacity",
+      "maker": "Tenacity team",
+      "category": "field-recording-sound-design",
+      "subcategory": "audio-editor",
+      "tags": [
+        "audio-editor",
+        "open-source",
+        "multitrack",
+        "linux"
+      ],
+      "short_description": "Volunteer-run open-source multitrack audio editor and recorder, forked from Audacity.",
+      "who_its_for": "Linux users and budget sound editors",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [
+        "Standalone"
+      ],
+      "price_type": "free",
+      "price_note": "Open source; price not stated on maker page · UNVERIFIED",
+      "license": "Open source (licence name UNVERIFIED)",
+      "official_url": "https://tenacityaudio.org/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -13576,6 +14188,36 @@
       "sample": false
     },
     {
+      "id": "tegeler-audio-manufaktur-vari-tube-compressor",
+      "name": "Vari Tube Compressor",
+      "maker": "Tegeler Audio Manufaktur",
+      "category": "outboard-processors",
+      "subcategory": "bus-compressor",
+      "tags": [
+        "compressor",
+        "vari-mu",
+        "tube",
+        "hardware"
+      ],
+      "short_description": "All-tube vari-mu stereo compressor for mix bus and mastering, with a colour-only mode.",
+      "who_its_for": "Mix and mastering engineers with outboard",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "€1,679.84 (shown for US at 0% VAT, plus shipping; sold out, in production when checked); USD price UNVERIFIED",
+      "license": "N/A (hardware)",
+      "official_url": "https://www.tegeler.com/en-US/VariTubeCompressor",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "manley-variable-mu",
       "name": "Variable Mu",
       "maker": "Manley",
@@ -13626,6 +14268,37 @@
       "price_note": "Free to read; posting needs a VCV account (account cost UNVERIFIED)",
       "license": "UNVERIFIED",
       "official_url": "https://community.vcvrack.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "verovio",
+      "name": "Verovio",
+      "maker": "Verovio project",
+      "category": "notation-scoring",
+      "subcategory": "engraving-library",
+      "tags": [
+        "notation",
+        "mei",
+        "musicxml",
+        "open-source",
+        "library"
+      ],
+      "short_description": "Open-source library that renders MEI, MusicXML and Humdrum scores to SVG and MIDI.",
+      "who_its_for": "Developers and musicians publishing scores online",
+      "platforms": [],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Open source; price not stated on maker page · UNVERIFIED",
+      "license": "LGPL-3.0",
+      "official_url": "https://www.verovio.org/index.xhtml",
       "affiliate_ok": false,
       "affiliate_url": "",
       "featured": false,
@@ -14274,6 +14947,45 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-11-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "zalmanim-zaltide",
+      "name": "ZalTide",
+      "maker": "Zalmanim (Simon)",
+      "category": "effects-plugins",
+      "subcategory": "multi-effect",
+      "tags": [
+        "pump",
+        "filter",
+        "reverb",
+        "free",
+        "clap"
+      ],
+      "short_description": "Free plugin with pump, ladder filter and reverb sections in a reorderable chain.",
+      "who_its_for": "Electronic producers wanting quick movement",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST3",
+        "AU",
+        "CLAP",
+        "Standalone"
+      ],
+      "price_type": "free",
+      "price_note": "Free",
+      "license": "UNVERIFIED",
+      "official_url": "https://www.zalmanim.com/2026/11/07/zaltide-free-plugin-3knobs/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-06",
       "confidence": "high",
       "sample": false
     },
