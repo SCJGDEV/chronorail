@@ -2293,8 +2293,10 @@
         "iOS"
       ],
       "formats": [
+        "VST",
         "VST3",
         "AU",
+        "AUv3",
         "AAX",
         "CLAP",
         "LV2",
@@ -8844,6 +8846,43 @@
       "sample": false
     },
     {
+      "id": "olympia-noise-co-patterning-3",
+      "name": "Patterning 3",
+      "maker": "Olympia Noise Co.",
+      "category": "mobile-music-apps",
+      "subcategory": "drum-sequencer",
+      "tags": [
+        "drum-machine",
+        "sequencer",
+        "polyrhythm",
+        "ipad",
+        "auv3"
+      ],
+      "short_description": "Circular drum machine where each track loops on its own ring, for polyrhythms.",
+      "who_its_for": "iPad beatmakers exploring polyrhythms and evolving patterns",
+      "platforms": [
+        "iOS",
+        "macOS"
+      ],
+      "formats": [
+        "AUv3",
+        "Standalone"
+      ],
+      "price_type": "one-time",
+      "price_note": "$29.99 (iPad and Apple Silicon Macs)",
+      "license": "UNVERIFIED",
+      "official_url": "https://olympianoiseco.com/apps/patterning-3/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-09",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "sonosaurus-paulxstretch",
       "name": "PaulXStretch",
       "maker": "Sonosaurus",
@@ -10837,8 +10876,8 @@
       "who_its_for": "Mixers in small rooms",
       "platforms": [],
       "formats": [],
-      "price_type": "one-time",
-      "price_note": "",
+      "price_type": "paid",
+      "price_note": "$899.00 list ($799.00 sale when checked) each at Sweetwater (checked 2026-12-09; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://www.focal.com/products/shape-65",
       "affiliate_ok": false,
@@ -10846,9 +10885,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-09",
+      "confidence": "high",
       "sample": false
     },
     {
