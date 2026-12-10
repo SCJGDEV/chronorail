@@ -3,7 +3,7 @@
 > A free, curated, AI-readable directory of music-production tools: DAWs, plugins, sample packs, hardware, AI music tools, learning, distribution and related services. Part of ChronoWare, made by SCJG (Pagosa Springs, Colorado).
 
 ## Data
-- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 377 listings, generated 2026-12-07.
+- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 420 listings, generated 2026-12-09.
 - [Categories](https://chronorail.si/data/categories.json): 29 category slugs with module codes.
 - [Stacks](https://chronorail.si/data/stacks.json): curated lists of listing IDs.
 
@@ -23,31 +23,31 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 
 ## Categories with listings
 - DW DAWs (daws): 14
-- VI Virtual Instruments (virtual-instruments): 22
-- FX Effects Plugins (effects-plugins): 21
+- VI Virtual Instruments (virtual-instruments): 23
+- FX Effects Plugins (effects-plugins): 22
 - MD Utility & MIDI Plugins (utility-midi-plugins): 11
-- SP Sample Packs & Libraries (sample-packs-libraries): 11
-- SM Sample Managers (sample-managers): 9
-- IF Audio Interfaces (audio-interfaces): 11
-- KB MIDI Controllers & Keyboards (midi-controllers-keyboards): 9
-- MN Monitors & Headphones (monitors-headphones): 10
-- MC Microphones (microphones): 10
-- HS Hardware Synths & Drum Machines (hardware-synths-drum-machines): 10
-- OB Outboard Processors (outboard-processors): 25
-- AG AI Music Generation (ai-music-generation): 10
-- AS AI Stems, Mix & Master (ai-stems-mix-master): 10
-- MX Mixing & Mastering Software (mixing-mastering-software): 10
+- SP Sample Packs & Libraries (sample-packs-libraries): 13
+- SM Sample Managers (sample-managers): 12
+- IF Audio Interfaces (audio-interfaces): 12
+- KB MIDI Controllers & Keyboards (midi-controllers-keyboards): 11
+- MN Monitors & Headphones (monitors-headphones): 12
+- MC Microphones (microphones): 11
+- HS Hardware Synths & Drum Machines (hardware-synths-drum-machines): 12
+- OB Outboard Processors (outboard-processors): 30
+- AG AI Music Generation (ai-music-generation): 12
+- AS AI Stems, Mix & Master (ai-stems-mix-master): 11
+- MX Mixing & Mastering Software (mixing-mastering-software): 12
 - MT Analysis & Metering (analysis-metering): 14
-- ED Learning & Education (learning-education): 9
-- DS Distribution & Aggregators (distribution-aggregators): 11
+- ED Learning & Education (learning-education): 11
+- DS Distribution & Aggregators (distribution-aggregators): 12
 - MK Marketplaces (marketplaces): 11
-- CO Collaboration & Feedback (collaboration-feedback): 10
-- NT Notation & Scoring (notation-scoring): 17
-- DJ Live & DJ Performance (live-dj-performance): 10
-- MB Mobile Music Apps (mobile-music-apps): 11
-- FR Field Recording & Sound Design (field-recording-sound-design): 16
-- PR Publishing, Rights & Metadata (publishing-rights-metadata): 21
+- CO Collaboration & Feedback (collaboration-feedback): 11
+- NT Notation & Scoring (notation-scoring): 20
+- DJ Live & DJ Performance (live-dj-performance): 11
+- MB Mobile Music Apps (mobile-music-apps): 13
+- FR Field Recording & Sound Design (field-recording-sound-design): 20
+- PR Publishing, Rights & Metadata (publishing-rights-metadata): 24
 - CM Communities & Forums (communities-forums): 19
 - GT Guitar & Amp Tools (guitar-amp-tools): 12
-- VX Vocal Tools (vocal-tools): 11
+- VX Vocal Tools (vocal-tools): 12
 - DR Drum & Groove Tools (drum-groove-tools): 12
