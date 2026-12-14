@@ -1,8 +1,8 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-12-09T03:15:27.627Z",
-  "count": 420,
+  "generated_at": "2026-12-14T03:16:57.306Z",
+  "count": 437,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
   "ranking_policy": "Order is by name. Featured, paid and affiliate status never changes order.",
@@ -645,7 +645,7 @@
       ],
       "formats": [],
       "price_type": "varies",
-      "price_note": "No membership fee; each service priced by the seller (examples $120–$250); platform fee UNVERIFIED",
+      "price_note": "No membership fee; sellers pay 8–15% commission; service prices set by sellers (examples UNVERIFIED)",
       "license": "N/A (service)",
       "official_url": "https://www.airgigs.com/",
       "affiliate_ok": false,
@@ -704,7 +704,7 @@
     {
       "id": "aiva",
       "name": "AIVA",
-      "maker": "AIVA Technologies",
+      "maker": "Aiva Technologies SARL",
       "category": "ai-music-generation",
       "subcategory": "ai-orchestral-and-midi-composer",
       "tags": [
@@ -789,7 +789,7 @@
       "platforms": [],
       "formats": [],
       "price_type": "paid",
-      "price_note": "Suites $99–$149 list (US); OS and formats UNVERIFIED",
+      "price_note": "EU page: Bass Suite €99, Marshall Suite €149 list; some suites €29 on sale when checked; US price, OS and formats UNVERIFIED",
       "license": "UNVERIFIED",
       "official_url": "https://www.softube.com/amp-room",
       "affiliate_ok": false,
@@ -1262,6 +1262,37 @@
       "sample": false
     },
     {
+      "id": "audio-plugin-deals",
+      "name": "Audio Plugin Deals",
+      "maker": "Audio Plugin Deals",
+      "category": "marketplaces",
+      "subcategory": "plugin-deals",
+      "tags": [
+        "deals",
+        "plugins",
+        "sample-libraries"
+      ],
+      "short_description": "Store running time-limited discounts on plugins, instruments and sample libraries from many developers.",
+      "who_its_for": "Budget-conscious producers building a plugin collection",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "varies",
+      "price_note": "Free to browse; deal prices vary per product",
+      "license": "N/A (service)",
+      "official_url": "https://audioplugin.deals/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "audio-science-review-forum",
       "name": "Audio Science Review",
       "maker": "Audio Science Review",
@@ -1280,7 +1311,7 @@
       ],
       "formats": [],
       "price_type": "unknown",
-      "price_note": "Some areas donor-only · cost UNVERIFIED",
+      "price_note": "Thread creation in some forums needs donor status; membership cost not stated · UNVERIFIED",
       "license": "Proprietary",
       "official_url": "https://www.audiosciencereview.com/forum/",
       "affiliate_ok": false,
@@ -1323,9 +1354,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-10",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -2156,6 +2187,37 @@
       "sample": false
     },
     {
+      "id": "boomy",
+      "name": "Boomy",
+      "maker": "Boomy",
+      "category": "ai-music-generation",
+      "subcategory": "song-generator",
+      "tags": [
+        "song-generation",
+        "web",
+        "distribution"
+      ],
+      "short_description": "Web tool that builds full songs from style picks and can release them to streaming services.",
+      "who_its_for": "Beginners and creators making songs without a DAW",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "freemium",
+      "price_note": "Free $0/mo; Creator $14.99/mo list ($9.99/mo sale when checked); Pro $39.99/mo list ($29.99/mo sale when checked)",
+      "license": "N/A (service)",
+      "official_url": "https://boomy.com/about",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "mediaarea-bwf-metaedit",
       "name": "BWF MetaEdit",
       "maker": "MediaArea",
@@ -2670,6 +2732,39 @@
       "sample": false
     },
     {
+      "id": "mixvibes-cross-dj",
+      "name": "Cross DJ",
+      "maker": "Mixvibes",
+      "category": "live-dj-performance",
+      "subcategory": "dj-app",
+      "tags": [
+        "dj",
+        "mobile",
+        "stems"
+      ],
+      "short_description": "DJ app for phone, tablet or Mac with two decks, effects and stems.",
+      "who_its_for": "DJs mixing on the go from a phone or tablet",
+      "platforms": [
+        "macOS",
+        "iOS",
+        "Android"
+      ],
+      "formats": [],
+      "price_type": "unknown",
+      "price_note": "UNVERIFIED (no price on maker page)",
+      "license": "Proprietary",
+      "official_url": "https://www.mixvibes.com/cross-dj",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "xfer-records-cthulhu",
       "name": "Cthulhu",
       "maker": "Xfer Records",
@@ -3045,6 +3140,35 @@
       "verification_status": "verified",
       "last_checked": "2026-12-01",
       "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "demucs",
+      "name": "Demucs",
+      "maker": "Alexandre Défossez (formerly Meta AI Research)",
+      "category": "ai-stems-mix-master",
+      "subcategory": "stem-separation",
+      "tags": [
+        "stems",
+        "open-source",
+        "command-line"
+      ],
+      "short_description": "Open-source tool that splits a mixed song into drums, bass, vocals and other stems.",
+      "who_its_for": "Producers isolating vocals, drums, or bass from finished mixes",
+      "platforms": [],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Free (open source; code MIT); model weights licence UNVERIFIED; platforms UNVERIFIED",
+      "license": "MIT (code); model weights licence UNVERIFIED",
+      "official_url": "https://github.com/adefossez/demucs",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -4161,7 +4285,7 @@
       ],
       "formats": [],
       "price_type": "one-time",
-      "price_note": "$599 · UNVERIFIED",
+      "price_note": "$699.99 at listed retailers (maker page; list price not shown)",
       "license": "Proprietary",
       "official_url": "https://zoomcorp.com/en/us/field-recorders/field-recorders/f6/",
       "affiliate_ok": false,
@@ -4169,9 +4293,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-10",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -6930,6 +7054,37 @@
       "sample": false
     },
     {
+      "id": "loopmasters",
+      "name": "Loopmasters",
+      "maker": "Loopmasters",
+      "category": "marketplaces",
+      "subcategory": "sample-pack-store",
+      "tags": [
+        "sample-packs",
+        "loops",
+        "free-downloads"
+      ],
+      "short_description": "Store for royalty-free sample packs and loops from many labels, with free taster packs.",
+      "who_its_for": "Producers needing genre-specific loops and one-shots",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "varies",
+      "price_note": "Free sample packs (tasters, label samplers); paid packs priced per pack",
+      "license": "N/A (service)",
+      "official_url": "https://www.loopmasters.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "loopy-pro",
       "name": "Loopy Pro",
       "maker": "Loopy Pro",
@@ -7239,6 +7394,42 @@
       "sample": false
     },
     {
+      "id": "meldaproduction-mautopitch",
+      "name": "MAutoPitch",
+      "maker": "MeldaProduction",
+      "category": "vocal-tools",
+      "subcategory": "pitch-correction",
+      "tags": [
+        "pitch-correction",
+        "free",
+        "vocals"
+      ],
+      "short_description": "Free automatic pitch correction for vocals and single-note instruments, with formant shift.",
+      "who_its_for": "Singers and producers needing quick free vocal tuning",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "price_type": "free",
+      "price_note": "Free (in MFreeFXBundle); also VST on both systems and CLAP (beta) on Windows",
+      "license": "Proprietary",
+      "official_url": "https://www.meldaproduction.com/MAutoPitch",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "cycling-74-max",
       "name": "Max",
       "maker": "Cycling '74",
@@ -7392,6 +7583,36 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "arturia-microfreak",
+      "name": "MicroFreak",
+      "maker": "Arturia",
+      "category": "hardware-synths-drum-machines",
+      "subcategory": "hybrid-synth",
+      "tags": [
+        "hybrid",
+        "synth",
+        "touch-keyboard",
+        "hardware"
+      ],
+      "short_description": "Compact hybrid synth with digital oscillators, an analog filter and a flat touch keyboard.",
+      "who_its_for": "Sound designers and synth players wanting unusual tones cheaply",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "US$399 (maker store; in store only)",
+      "license": "N/A (hardware)",
+      "official_url": "https://www.arturia.com/store/microfreak",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -8310,6 +8531,37 @@
       "sample": false
     },
     {
+      "id": "shure-mv7-plus",
+      "name": "MV7+",
+      "maker": "Shure",
+      "category": "microphones",
+      "subcategory": "dynamic-mic",
+      "tags": [
+        "dynamic",
+        "usb",
+        "xlr",
+        "podcast",
+        "hardware"
+      ],
+      "short_description": "Dynamic mic with USB-C and XLR outputs, onboard processing and a touch mute panel.",
+      "who_its_for": "Podcasters, streamers, and home vocalists",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$299.00 list ($255.00 sale when checked, Shure US store)",
+      "license": "N/A (hardware)",
+      "official_url": "https://www.shure.com/en-US/products/microphones/mv7?variant=MV7%252B-K",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "tbproaudio-mvmeter2",
       "name": "mvMeter2",
       "maker": "TBProAudio",
@@ -8917,6 +9169,36 @@
       "sample": false
     },
     {
+      "id": "aston-microphones-origin",
+      "name": "ORIGIN",
+      "maker": "Aston Microphones",
+      "category": "microphones",
+      "subcategory": "condenser-mic",
+      "tags": [
+        "condenser",
+        "cardioid",
+        "vocals",
+        "hardware"
+      ],
+      "short_description": "Cardioid condenser mic with a built-in pop filter, pad and low-cut switch.",
+      "who_its_for": "Home-studio vocalists and acoustic guitar players",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$209.00 on maker store, tax included as shown; store currency/region UNVERIFIED",
+      "license": "N/A (hardware)",
+      "official_url": "https://www.astonmics.com/products/origin",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "expressive-e-osmose",
       "name": "Osmose",
       "maker": "Expressive E",
@@ -8952,6 +9234,35 @@
       "verification_status": "verified",
       "last_checked": "2026-11-06",
       "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "waves-ovox",
+      "name": "OVox Vocal ReSynthesis",
+      "maker": "Waves",
+      "category": "vocal-tools",
+      "subcategory": "vocal-synth",
+      "tags": [
+        "vocoder",
+        "harmony",
+        "vocal-synth"
+      ],
+      "short_description": "Vocal synth that turns sung notes into harmonies, chords and vocoder sounds.",
+      "who_its_for": "Producers wanting creative vocal synth and vocoder effects",
+      "platforms": [],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "$149 list ($29.99 sale when checked); platforms and formats UNVERIFIED",
+      "license": "Proprietary",
+      "official_url": "https://www.waves.com/plugins/ovox-vocal-resynthesis",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -9205,6 +9516,44 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "venomode-phrasebox-2",
+      "name": "Phrasebox 2",
+      "maker": "Venomode",
+      "category": "utility-midi-plugins",
+      "subcategory": "midi-generator",
+      "tags": [
+        "midi",
+        "chords",
+        "phrases",
+        "linux"
+      ],
+      "short_description": "MIDI plugin that plays drawn phrases following the chords you hold.",
+      "who_its_for": "Producers turning simple chords into melodic phrases",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "price_type": "one-time",
+      "price_note": "£69 (also VST2); USD price UNVERIFIED",
+      "license": "Proprietary",
+      "official_url": "https://venomode.com/plugins/phrasebox-2",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -11995,6 +12344,37 @@
       "sample": false
     },
     {
+      "id": "tiktok-soundon",
+      "name": "SoundOn",
+      "maker": "TikTok",
+      "category": "distribution-aggregators",
+      "subcategory": "distributor",
+      "tags": [
+        "distribution",
+        "tiktok",
+        "streaming"
+      ],
+      "short_description": "TikTok's distributor that sends releases to TikTok and other streaming services.",
+      "who_its_for": "Indie artists releasing singles and chasing short-form discovery",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "freemium",
+      "price_note": "Lite $0/mo (keep 90%); Core $2.50/mo and Max $6.25/mo billed annually (keep 100%)",
+      "license": "N/A (service)",
+      "official_url": "https://www.soundon.global/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "soundraw",
       "name": "SOUNDRAW",
       "maker": "SOUNDRAW Inc.",
@@ -12099,6 +12479,35 @@
       "verification_status": "verified",
       "last_checked": "2026-11-14",
       "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "soundtrap",
+      "name": "Soundtrap",
+      "maker": "Soundtrap AB",
+      "category": "collaboration-feedback",
+      "subcategory": "online-studio",
+      "tags": [
+        "browser-daw",
+        "collaboration",
+        "remote"
+      ],
+      "short_description": "Browser studio where several people record and edit the same song together.",
+      "who_its_for": "Songwriters and bands working remotely",
+      "platforms": [],
+      "formats": [],
+      "price_type": "freemium",
+      "price_note": "Free; paid plans US$9.59–16.59/mo billed yearly (Sound Starter 9.59, Music Production 13.59, Vocals & Songwriting 13.59, Production & Vocals 16.59); 7-day trial; platforms UNVERIFIED",
+      "license": "Proprietary",
+      "official_url": "https://www.soundtrap.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -13936,6 +14345,39 @@
       "sample": false
     },
     {
+      "id": "ultramixer",
+      "name": "UltraMixer",
+      "maker": "UltraMixer Digital Audio Solutions",
+      "category": "live-dj-performance",
+      "subcategory": "dj-software",
+      "tags": [
+        "dj",
+        "karaoke",
+        "video",
+        "auto-dj"
+      ],
+      "short_description": "DJ software with up to four players, Auto DJ, video and karaoke.",
+      "who_its_for": "Mobile DJs, wedding DJs, and dance schools",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "Home €49.95, Basic €99.95, Pro Entertain €199.95; upgrades from €24.95; free trial; USD price UNVERIFIED",
+      "license": "Proprietary",
+      "official_url": "https://ultramixer.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "unitedmasters",
       "name": "UnitedMasters",
       "maker": "UnitedMasters Inc.",
@@ -14644,6 +15086,41 @@
       "sample": false
     },
     {
+      "id": "universal-audio-volt-276",
+      "name": "Volt 276",
+      "maker": "Universal Audio",
+      "category": "audio-interfaces",
+      "subcategory": "usb-interface",
+      "tags": [
+        "usb",
+        "2-channel",
+        "compressor",
+        "midi",
+        "hardware"
+      ],
+      "short_description": "Two-channel USB interface with two preamps, a built-in analog compressor and MIDI.",
+      "who_its_for": "Solo home producers recording vocals and guitar",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "iOS"
+      ],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$299",
+      "license": "N/A (hardware)",
+      "official_url": "https://www.uaudio.com/products/volt-276-usb-audio-interface",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "steven-slate-audio-vsx",
       "name": "VSX",
       "maker": "Steven Slate Audio",
@@ -14673,6 +15150,37 @@
       "verification_status": "verified",
       "last_checked": "2026-11-14",
       "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "vydia",
+      "name": "Vydia",
+      "maker": "Vydia Inc.",
+      "category": "distribution-aggregators",
+      "subcategory": "distributor",
+      "tags": [
+        "distribution",
+        "royalties",
+        "labels"
+      ],
+      "short_description": "Distribution, rights and royalty platform for labels and artists, joined by invite request.",
+      "who_its_for": "Independent labels and managers with growing catalogues",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "unknown",
+      "price_note": "No public pricing; join by invite request",
+      "license": "N/A (service)",
+      "official_url": "https://vydia.com/digital-distribution/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -14735,6 +15243,36 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "warm-audio-wa-47jr",
+      "name": "WA-47jr",
+      "maker": "Warm Audio",
+      "category": "microphones",
+      "subcategory": "condenser-mic",
+      "tags": [
+        "condenser",
+        "fet",
+        "multi-pattern",
+        "hardware"
+      ],
+      "short_description": "Transformerless FET condenser mic with three polar patterns, pad and high-pass filter.",
+      "who_its_for": "Home-studio vocalists and acoustic instrument recordists",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "MSRP $299 (sold through dealers)",
+      "license": "N/A (hardware)",
+      "official_url": "https://warmaudio.com/wa47jr",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
       "sample": false
     },
     {
