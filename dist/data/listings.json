@@ -468,7 +468,7 @@
       ],
       "formats": [],
       "price_type": "varies",
-      "price_note": "No membership fee; sellers pay 8–15% commission; service prices set by sellers (examples UNVERIFIED)",
+      "price_note": "No membership fee; sellers pay 8–15% commission; service prices set by sellers",
       "license": "N/A (service)",
       "official_url": "https://www.airgigs.com/",
       "affiliate_ok": false,
@@ -476,9 +476,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "medium",
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -2803,6 +2803,36 @@
       "sample": false
     },
     {
+      "id": "jez-riley-french-d-series-hydrophones",
+      "name": "d-series+ hydrophones",
+      "maker": "Jez riley French",
+      "category": "field-recording-sound-design",
+      "subcategory": "hydrophone",
+      "tags": [
+        "hydrophone",
+        "underwater",
+        "field-recording",
+        "hardware"
+      ],
+      "short_description": "Small handmade underwater microphones, supplied with 5 m of cable.",
+      "who_its_for": "Field recordists and sound designers",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "£68 (UK) / £70 (rest of world), with 5 m cable (maker site)",
+      "license": "N/A (hardware)",
+      "official_url": "https://www.jezrileyfrench.co.uk/hydrophones.php",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-15",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "heavyocity-damage-2",
       "name": "Damage",
       "maker": "Heavyocity",
@@ -2981,7 +3011,7 @@
       "platforms": [],
       "formats": [],
       "price_type": "free",
-      "price_note": "Free (open source; code MIT); model weights licence UNVERIFIED; platforms UNVERIFIED",
+      "price_note": "Free (open source; code MIT); model weights licence unclear per README; Windows/macOS/Linux setup pages exist; maintainer says not actively developing · UNVERIFIED",
       "license": "MIT (code); model weights licence UNVERIFIED",
       "official_url": "https://github.com/adefossez/demucs",
       "affiliate_ok": false,
@@ -3055,7 +3085,7 @@
       ],
       "formats": [],
       "price_type": "one-time",
-      "price_note": "$1,149 (out of stock when checked)",
+      "price_note": "$1,149 (out of stock when checked) · UNVERIFIED: Overbridge OS support not stated on page",
       "license": "N/A (hardware)",
       "official_url": "https://www.elektron.se/explore/digitakt-ii",
       "affiliate_ok": false,
@@ -3422,6 +3452,39 @@
       "verification_status": "verified",
       "last_checked": "2026-11-24",
       "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "tascam-dr-40x",
+      "name": "DR-40X",
+      "maker": "TASCAM",
+      "category": "field-recording-sound-design",
+      "subcategory": "handheld-recorder",
+      "tags": [
+        "recorder",
+        "handheld",
+        "usb-interface",
+        "hardware"
+      ],
+      "short_description": "Handheld four-track recorder with built-in mics, XLR inputs and a USB interface mode.",
+      "who_its_for": "Budget field recordists",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [],
+      "price_type": "unknown",
+      "price_note": "No price on maker page · UNVERIFIED; platforms = USB interface mode (USB 2.0+)",
+      "license": "N/A (hardware)",
+      "official_url": "https://tascam.com/us/product/dr-40x/top",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -4961,6 +5024,43 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "quamplex-geonkick",
+      "name": "Geonkick",
+      "maker": "Quamplex",
+      "category": "drum-groove-tools",
+      "subcategory": "percussion-synth",
+      "tags": [
+        "drum-synth",
+        "kicks",
+        "open-source",
+        "linux"
+      ],
+      "short_description": "Percussion synth for designing kicks, snares, hats and effects, with sample export.",
+      "who_its_for": "Linux beatmakers",
+      "platforms": [
+        "Linux",
+        "Windows"
+      ],
+      "formats": [
+        "LV2",
+        "VST3",
+        "Standalone"
+      ],
+      "price_type": "freemium",
+      "price_note": "Basic version free; full version binaries 15.00 EUR (v3.9.2 when checked)",
+      "license": "Free software (licence name UNVERIFIED)",
+      "official_url": "https://quamplex.com/geonkick",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-15",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -8498,6 +8598,37 @@
       "sample": false
     },
     {
+      "id": "native-instruments-community",
+      "name": "Native Instruments Community",
+      "maker": "Native Instruments",
+      "category": "communities-forums",
+      "subcategory": "vendor-forum",
+      "tags": [
+        "forum",
+        "native-instruments",
+        "support"
+      ],
+      "short_description": "Official forum for help and talk about Native Instruments software and hardware.",
+      "who_its_for": "Komplete, Kontakt and Maschine users",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Register to post; no fees shown · UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://community.native-instruments.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "izotope-nectar-4",
       "name": "Nectar",
       "maker": "iZotope",
@@ -8846,6 +8977,39 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "ocenaudio",
+      "name": "ocenaudio",
+      "maker": "Ocen Audio",
+      "category": "field-recording-sound-design",
+      "subcategory": "audio-editor",
+      "tags": [
+        "audio-editor",
+        "waveform",
+        "free"
+      ],
+      "short_description": "Free audio editor for trimming, cleaning and analysing recordings.",
+      "who_its_for": "Anyone editing field recordings and samples",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Free download (v3.22.3 when checked)",
+      "license": "UNVERIFIED",
+      "official_url": "https://www.ocenaudio.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-15",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -9904,6 +10068,38 @@
       "sample": false
     },
     {
+      "id": "ppl",
+      "name": "PPL",
+      "maker": "PPL",
+      "category": "publishing-rights-metadata",
+      "subcategory": "neighbouring-rights",
+      "tags": [
+        "royalties",
+        "uk",
+        "performers",
+        "neighbouring-rights"
+      ],
+      "short_description": "UK body that licenses recorded music and pays royalties to performers and recording rights holders.",
+      "who_its_for": "Performers and labels with UK airplay",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Free to join; UK royalties paid annually in June",
+      "license": "N/A (service)",
+      "official_url": "https://www.ppluk.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-15",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "golden-age-audio-pre-73-mkiv",
       "name": "Pre-73 MkIV",
       "maker": "Golden Age Audio",
@@ -10052,6 +10248,38 @@
       "price_note": "One-off £100 writer joining fee; MCPS joining fee UNVERIFIED",
       "license": "N/A (service)",
       "official_url": "https://www.prsformusic.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "puddletag",
+      "name": "puddletag",
+      "maker": "puddletag project",
+      "category": "publishing-rights-metadata",
+      "subcategory": "tag-editor",
+      "tags": [
+        "tag-editor",
+        "metadata",
+        "open-source",
+        "linux"
+      ],
+      "short_description": "Spreadsheet-style audio tag editor, mainly for Linux.",
+      "who_its_for": "Linux-based producers",
+      "platforms": [
+        "Linux"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Open source; price not stated · UNVERIFIED",
+      "license": "GPL-3.0",
+      "official_url": "https://docs.puddletag.net/",
       "affiliate_ok": false,
       "affiliate_url": "",
       "featured": false,
@@ -10450,7 +10678,7 @@
         "AAX"
       ],
       "price_type": "one-time",
-      "price_note": "£59 list (£40.80 sale when checked; page showed GBP) · UNVERIFIED",
+      "price_note": "£59 list (£40.80 sale when checked; page showed GBP)",
       "license": "Proprietary",
       "official_url": "https://www.masteringthemix.com/products/reference",
       "affiliate_ok": false,
@@ -10458,9 +10686,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-14",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -10679,6 +10907,44 @@
       "verification_status": "verified",
       "last_checked": "2026-11-28",
       "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "tiagolr-ripplerx",
+      "name": "RipplerX",
+      "maker": "tiagolr",
+      "category": "virtual-instruments",
+      "subcategory": "physical-modelling-synth",
+      "tags": [
+        "synth",
+        "physical-modelling",
+        "percussion",
+        "open-source"
+      ],
+      "short_description": "Open-source physically modelled synth for struck, plucked and resonant percussive tones.",
+      "who_its_for": "Producers wanting mallet and bell sounds",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [
+        "VST3",
+        "AU",
+        "LV2"
+      ],
+      "price_type": "free",
+      "price_note": "Open source (GPL-3.0); price not stated · UNVERIFIED; macOS builds untested and unsigned per README",
+      "license": "GPL-3.0",
+      "official_url": "https://github.com/tiagolr/ripplerx",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -11427,6 +11693,39 @@
       "verification_status": "verified",
       "last_checked": "2026-11-28",
       "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "baconpaul-six-sines",
+      "name": "Six Sines",
+      "maker": "Paul Walker (baconpaul)",
+      "category": "virtual-instruments",
+      "subcategory": "fm-synth",
+      "tags": [
+        "synth",
+        "fm",
+        "open-source"
+      ],
+      "short_description": "Open-source six-operator synth using phase, amplitude and ring modulation between oscillators.",
+      "who_its_for": "Sound designers on any OS",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Free (README says the author gives it away); plugin formats UNVERIFIED",
+      "license": "MIT",
+      "official_url": "https://github.com/baconpaul/six-sines",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
@@ -13370,6 +13669,37 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "tape-op-message-board",
+      "name": "Tape Op Message Board",
+      "maker": "Tape Op",
+      "category": "communities-forums",
+      "subcategory": "recording-forum",
+      "tags": [
+        "forum",
+        "recording",
+        "studio"
+      ],
+      "short_description": "Long-running forum on recording technique, gear and studio building.",
+      "who_its_for": "Recordists interested in technique",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Readable without sign-in; register to post; no fees shown · UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://messageboard.tapeop.com/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
       "sample": false
     },
     {
