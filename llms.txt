@@ -3,7 +3,7 @@
 > A free, curated, AI-readable directory of music-production tools: DAWs, plugins, sample packs, hardware, AI music tools, learning, distribution and related services. Part of ChronoWare, made by SCJG (Pagosa Springs, Colorado).
 
 ## Data
-- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 447 listings, generated 2026-12-15.
+- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 449 listings, generated 2026-12-16.
 - [Categories](https://chronorail.si/data/categories.json): 29 category slugs with module codes.
 - [Stacks](https://chronorail.si/data/stacks.json): curated lists of listing IDs.
 
@@ -30,7 +30,7 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 - SM Sample Managers (sample-managers): 12
 - IF Audio Interfaces (audio-interfaces): 13
 - KB MIDI Controllers & Keyboards (midi-controllers-keyboards): 11
-- MN Monitors & Headphones (monitors-headphones): 12
+- MN Monitors & Headphones (monitors-headphones): 13
 - MC Microphones (microphones): 14
 - HS Hardware Synths & Drum Machines (hardware-synths-drum-machines): 13
 - OB Outboard Processors (outboard-processors): 30
@@ -48,6 +48,6 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 - FR Field Recording & Sound Design (field-recording-sound-design): 23
 - PR Publishing, Rights & Metadata (publishing-rights-metadata): 26
 - CM Communities & Forums (communities-forums): 21
-- GT Guitar & Amp Tools (guitar-amp-tools): 12
+- GT Guitar & Amp Tools (guitar-amp-tools): 13
 - VX Vocal Tools (vocal-tools): 14
 - DR Drum & Groove Tools (drum-groove-tools): 13
