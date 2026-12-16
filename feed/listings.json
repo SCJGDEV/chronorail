@@ -1,8 +1,8 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-12-15T03:15:39.249Z",
-  "count": 447,
+  "generated_at": "2026-12-16T03:15:03.029Z",
+  "count": 449,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
   "ranking_policy": "Order is by name. Featured, paid and affiliate status never changes order.",
@@ -275,6 +275,36 @@
       "scjg_owned": false,
       "verification_status": "verified",
       "last_checked": "2026-12-06",
+      "confidence": "high",
+      "sample": false
+    },
+    {
+      "id": "jbl-professional-305p-mkii",
+      "name": "305P MkII",
+      "maker": "JBL Professional",
+      "category": "monitors-headphones",
+      "subcategory": "compact-studio-monitor",
+      "tags": [
+        "studio-monitor",
+        "powered",
+        "5-inch",
+        "hardware"
+      ],
+      "short_description": "Powered two-way 5-inch studio monitor with a waveguide for a wide stereo image.",
+      "who_its_for": "Home-studio producers mixing in small rooms",
+      "platforms": [],
+      "formats": [],
+      "price_type": "one-time",
+      "price_note": "$199.00 each (JBL store, jbl.com; sold out when checked)",
+      "license": "N/A (hardware)",
+      "official_url": "https://jblpro.com/en-US/products/305p-mkii",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-15",
       "confidence": "high",
       "sample": false
     },
@@ -1992,6 +2022,44 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "positive-grid-bias-x",
+      "name": "BIAS X",
+      "maker": "Positive Grid",
+      "category": "guitar-amp-tools",
+      "subcategory": "amp-sim",
+      "tags": [
+        "amp-sim",
+        "guitar",
+        "bass",
+        "effects"
+      ],
+      "short_description": "Guitar and bass amp and effects software that builds tones from text prompts or a reference recording.",
+      "who_its_for": "Guitarists and bassists recording direct",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST3",
+        "AU",
+        "AAX",
+        "Standalone"
+      ],
+      "price_type": "paid",
+      "price_note": "$149 list ($89 sale when checked)",
+      "license": "UNVERIFIED",
+      "official_url": "https://www.positivegrid.com/products/bias-x",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-15",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -8301,7 +8369,7 @@
         "Standalone"
       ],
       "price_type": "freemium",
-      "price_note": "Free on Windows / paid Mac App Store version (~$24.99) · UNVERIFIED",
+      "price_note": "Free on Windows (voluntary donation); Mac $24.99 direct (7-day free trial) · UNVERIFIED: Mac App Store price, licence",
       "license": "Proprietary",
       "official_url": "https://www.mp3tag.de/en/",
       "affiliate_ok": false,
@@ -8310,7 +8378,7 @@
       "paid_placement": false,
       "scjg_owned": false,
       "verification_status": "unverified",
-      "last_checked": "",
+      "last_checked": "2026-12-15",
       "confidence": "ai-sourced",
       "sample": false
     },
