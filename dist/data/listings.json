@@ -13422,8 +13422,8 @@
       "who_its_for": "Hybrid mix engineers adding analog bus compression",
       "platforms": [],
       "formats": [],
-      "price_type": "unknown",
-      "price_note": "Dealer pricing · UNVERIFIED",
+      "price_type": "paid",
+      "price_note": "$1,499.00 at Sweetwater (checked 2026-12-18; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://heritageaudio.com/successor/",
       "affiliate_ok": false,
@@ -13431,9 +13431,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "medium",
+      "verification_status": "verified",
+      "last_checked": "2026-12-18",
+      "confidence": "high",
       "sample": false
     },
     {
