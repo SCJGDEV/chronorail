@@ -1,7 +1,7 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-12-18T15:00:19.708Z",
+  "generated_at": "2026-12-19T03:14:47.619Z",
   "count": 454,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
@@ -14880,8 +14880,8 @@
         "iOS"
       ],
       "formats": [],
-      "price_type": "one-time",
-      "price_note": "$699.95 · UNVERIFIED",
+      "price_type": "paid",
+      "price_note": "$699.95 at Sweetwater (checked 2026-12-18; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://motu.com/en-us/products/gen5/ultralite-mk5/",
       "affiliate_ok": false,
@@ -14889,9 +14889,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-18",
+      "confidence": "high",
       "sample": false
     },
     {
