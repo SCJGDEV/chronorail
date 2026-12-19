@@ -9,7 +9,7 @@ cp index.html 404.html config.js llms.txt manifest.webmanifest sw.js _headers di
 mkdir -p dist/assets/brand && cp assets/brand/*.svg assets/brand/*.png dist/assets/brand/
 cp assets/tokens.css assets/app.css assets/app.js assets/legal.js assets/skin.js assets/telemetry.js assets/icon.svg dist/assets/
 cp data/listings.json data/categories.json data/stacks.json dist/data/
-cp feed/listings.json dist/feed/
+cp feed/listings.json feed/names.csv dist/feed/
 # Indexed by default (Silas, 2026-11-18). Run with NOINDEX=1 to hide a build from search engines.
 printf 'User-agent: *\nAllow: /\n' > dist/robots.txt
 if [ "${NOINDEX:-0}" = "1" ]; then
