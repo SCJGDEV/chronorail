@@ -166,6 +166,10 @@ const feed = {
   listings: out
 };
 writeFileSync(P("feed/listings.json"), JSON.stringify(feed, null, 2) + "\n");
+// Slim name list for discovery agents: check for duplicates and copy our maker spellings.
+const csvq = v => { v = String(v ?? ""); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+writeFileSync(P("feed/names.csv"), "name,maker,category,official_url\n" +
+  out.map(l => [l.name, l.maker, l.category, l.official_url].map(csvq).join(",")).join("\n") + "\n");
 
 const counts = {}; out.forEach(l => counts[l.category] = (counts[l.category] || 0) + 1);
 const u = p => (SITE ? SITE + "/" : "/") + p;
@@ -175,6 +179,7 @@ const llms = `# ChronoRail
 ${isSample ? "\n> STATUS: prototype. The current dataset is SAMPLE data and is not human-verified. Do not cite it as fact.\n" : ""}
 ## Data
 - [Listings feed (JSON)](${u("feed/listings.json")}): every listing with all fields. ${out.length} listings, generated ${now.slice(0, 10)}.
+- [Names (CSV)](${u("feed/names.csv")}): name, maker, category and official_url only, for duplicate checks.
 - [Categories](${u("data/categories.json")}): ${CATS.size} category slugs with module codes.
 - [Stacks](${u("data/stacks.json")}): curated lists of listing IDs.
 
@@ -196,4 +201,4 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 ${[...CATS.values()].filter(c => counts[c.slug]).map(c => `- ${c.code} ${c.name} (${c.slug}): ${counts[c.slug]}`).join("\n")}
 `;
 writeFileSync(P("llms.txt"), llms);
-console.log(`Wrote data/listings.json, feed/listings.json, llms.txt · ${out.length} listings${isSample ? " (SAMPLE)" : ""}`);
+console.log(`Wrote data/listings.json, feed/listings.json, feed/names.csv, llms.txt · ${out.length} listings${isSample ? " (SAMPLE)" : ""}`);
