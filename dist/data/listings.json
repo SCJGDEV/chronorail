@@ -14555,8 +14555,8 @@
       "who_its_for": "Commercial recording studios; vocal producers",
       "platforms": [],
       "formats": [],
-      "price_type": "one-time",
-      "price_note": "",
+      "price_type": "paid",
+      "price_note": "$3,750.00 at Sweetwater (checked 2026-12-20; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://www.neumann.com/en-us/products/microphones/u-87-ai",
       "affiliate_ok": false,
@@ -14564,9 +14564,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-20",
+      "confidence": "high",
       "sample": false
     },
     {
