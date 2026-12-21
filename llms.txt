@@ -3,7 +3,7 @@
 > A free, curated, AI-readable directory of music-production tools: DAWs, plugins, sample packs, hardware, AI music tools, learning, distribution and related services. Part of ChronoWare, made by SCJG (Pagosa Springs, Colorado).
 
 ## Data
-- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 454 listings, generated 2026-12-20.
+- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 470 listings, generated 2026-12-21.
 - [Categories](https://chronorail.si/data/categories.json): 29 category slugs with module codes.
 - [Stacks](https://chronorail.si/data/stacks.json): curated lists of listing IDs.
 
@@ -25,23 +25,23 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 - DW DAWs (daws): 14
 - VI Virtual Instruments (virtual-instruments): 25
 - FX Effects Plugins (effects-plugins): 22
-- MD Utility & MIDI Plugins (utility-midi-plugins): 12
+- MD Utility & MIDI Plugins (utility-midi-plugins): 13
 - SP Sample Packs & Libraries (sample-packs-libraries): 13
-- SM Sample Managers (sample-managers): 12
+- SM Sample Managers (sample-managers): 13
 - IF Audio Interfaces (audio-interfaces): 13
-- KB MIDI Controllers & Keyboards (midi-controllers-keyboards): 11
+- KB MIDI Controllers & Keyboards (midi-controllers-keyboards): 13
 - MN Monitors & Headphones (monitors-headphones): 13
 - MC Microphones (microphones): 14
 - HS Hardware Synths & Drum Machines (hardware-synths-drum-machines): 13
 - OB Outboard Processors (outboard-processors): 34
 - AG AI Music Generation (ai-music-generation): 13
-- AS AI Stems, Mix & Master (ai-stems-mix-master): 12
-- MX Mixing & Mastering Software (mixing-mastering-software): 12
-- MT Analysis & Metering (analysis-metering): 14
-- ED Learning & Education (learning-education): 11
+- AS AI Stems, Mix & Master (ai-stems-mix-master): 14
+- MX Mixing & Mastering Software (mixing-mastering-software): 13
+- MT Analysis & Metering (analysis-metering): 15
+- ED Learning & Education (learning-education): 14
 - DS Distribution & Aggregators (distribution-aggregators): 14
 - MK Marketplaces (marketplaces): 13
-- CO Collaboration & Feedback (collaboration-feedback): 12
+- CO Collaboration & Feedback (collaboration-feedback): 17
 - NT Notation & Scoring (notation-scoring): 20
 - DJ Live & DJ Performance (live-dj-performance): 13
 - MB Mobile Music Apps (mobile-music-apps): 13
