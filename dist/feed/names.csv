@@ -78,6 +78,8 @@ ChowTapeModel,Chowdhury DSP,effects-plugins,https://chowdsp.com/products.html
 Cleanfeed,Cleanfeed,collaboration-feedback,https://cleanfeed.net/pro
 Clear,Antinode Audio (formerly Supertone),vocal-tools,https://antinodeaudio.com/clear
 Cloudlifter CL-1,Cloud Microphones,outboard-processors,https://cloudmicrophones.com/products/cloudlifter-cl-1
+Comp-2A,Golden Age Audio,outboard-processors,https://goldenageaudio.com/outboard-hardware/compressors/comp-2a-2/
+Comp-3A,Golden Age Audio,outboard-processors,https://goldenageaudio.com/outboard-hardware/compressors/comp-3a/
 Comp-54 MKIII,Golden Age Audio,outboard-processors,https://goldenageaudio.com/outboard-hardware/compressors/comp-54-mkiii/
 ComposerCloud+,EastWest Sounds,sample-packs-libraries,https://www.soundsonline.com/composercloud
 COSMOS Sample Finder,Waves,sample-managers,https://www.waves.com/plugins/cosmos-sample-finder
@@ -180,7 +182,9 @@ iLoud Micro Monitor Pro,IK Multimedia,monitors-headphones,https://ikmultimedia.c
 Impact LX mk3,Nektar,midi-controllers-keyboards,https://nektartech.com/products/impact-lxmk3/
 Inner Pitch,Auburn Sounds,effects-plugins,https://www.auburnsounds.com/products/InnerPitch.html
 Insight,iZotope,analysis-metering,https://www.izotope.com/en/products/insight.html
+International Standard Recording Code (ISRC),IFPI,publishing-rights-metadata,https://isrc.ifpi.org/
 iReal Pro,Technimo,notation-scoring,https://www.irealpro.com/
+ISRC Finder,Soundcharts,publishing-rights-metadata,https://soundcharts.com/en/isrc-finder
 iZotope RX,iZotope,ai-stems-mix-master,https://www.izotope.com/en/products/rx.html
 Jamulus,Jamulus project,collaboration-feedback,https://jamulus.app/
 JDI,Radial Engineering,outboard-processors,https://www.radialeng.com/product/jdi
@@ -208,7 +212,9 @@ Launchpad X,Novation,midi-controllers-keyboards,https://novationmusic.com/produc
 LCD-X,Audeze,monitors-headphones,https://www.audeze.com/products/lcd-x
 LCT 440 PURE,LEWITT,microphones,https://lewitt-audio.com/microphones/lct-recording/lct-440-pure
 Learning Music & Learning Synths,Ableton,learning-education,https://learningmusic.ableton.com/
+Lens,Auburn Sounds,effects-plugins,https://www.auburnsounds.com/products/Lens.html
 LEVELS,Mastering The Mix,analysis-metering,https://www.masteringthemix.com/products/levels
+Life,XLN Audio,field-recording-sound-design,https://www.xlnaudio.com/products/life
 LilyPond,GNU Project,notation-scoring,https://lilypond.org/
 lines,monome,communities-forums,https://llllllll.co/
 LinnStrument,Roger Linn Design,midi-controllers-keyboards,https://www.rogerlinndesign.com/linnstrument
@@ -270,6 +276,7 @@ MV7+,Shure,microphones,https://www.shure.com/en-US/products/microphones/mv7?vari
 mvMeter2,TBProAudio,analysis-metering,https://www.tbproaudio.de/products/mvmeter2
 NadIR,Ignite Amps,guitar-amp-tools,https://www.igniteamps.com/#nadir
 Nail The Mix,Unstoppable Recording Machine,learning-education,https://www.nailthemix.com/
+nanoKEY Fold,KORG,midi-controllers-keyboards,https://www.korg.com/uk/products/computergear/nanokey_fold/
 Native Instruments Community,Native Instruments,communities-forums,https://community.native-instruments.com/
 Nectar,iZotope,vocal-tools,https://www.izotope.com/en/products/nectar.html
 Neural Amp Modeler (NAM),Steven Atkinson,guitar-amp-tools,https://www.neuralampmodeler.com/
@@ -289,6 +296,9 @@ OP-1 field,Teenage Engineering,hardware-synths-drum-machines,https://teenage.eng
 OptoFET,Rupert Neve Designs,outboard-processors,https://www.rupertneve.com/products/optofet
 ORIGIN,Aston Microphones,microphones,https://www.astonmics.com/products/origin
 Osmose,Expressive E,midi-controllers-keyboards,https://www.expressivee.com/2-osmose
+Outboard-C,Outboard Audio,effects-plugins,https://outboard.audio/en/press/outboard-compressor
+Outboard-EQ,Outboard Audio,effects-plugins,https://outboard.audio/en/press/outboard-eq
+Outboard-Verb,Outboard Audio,effects-plugins,https://outboard.audio/en/press/outboard-verb
 OVox Vocal ReSynthesis,Waves,vocal-tools,https://www.waves.com/plugins/ovox-vocal-resynthesis
 Ozone 12,iZotope,mixing-mastering-software,https://www.izotope.com/en/products/ozone.html
 Panagement,Auburn Sounds,effects-plugins,https://www.auburnsounds.com/products/Panagement.html
@@ -310,6 +320,7 @@ Playbeat,Audiomodern,utility-midi-plugins,https://audiomodern.com/shop/plugins/p
 PlayScore 2,PlayScore,notation-scoring,https://www.playscore.co/
 plugdata,plugdata,virtual-instruments,https://plugdata.org/
 Plugin Boutique,Plugin Boutique,marketplaces,https://www.pluginboutique.com/
+Podium,studiop5,notation-scoring,https://studiop5.org/
 Podolski,u-he,virtual-instruments,https://u-he.com/products/podolski/
 PolyBrute 12,Arturia,hardware-synths-drum-machines,https://www.arturia.com/products/hardware-synths/polybrute-12/overview
 Portacapture X6,TASCAM,field-recording-sound-design,https://tascam.com/us/product/portacapture_x6/top
@@ -317,6 +328,7 @@ Portacapture X8,Tascam,field-recording-sound-design,https://tascam.com/us/produc
 Portal,Output,effects-plugins,https://output.com/products/portal
 PPL,PPL,publishing-rights-metadata,https://www.ppluk.com/
 Pre-73 MkIV,Golden Age Audio,outboard-processors,https://goldenageaudio.com/outboard-hardware/preamps/pre-73-mk-iv/
+PRE-73 PREMIER,Golden Age Premier,outboard-processors,https://goldenageaudio.com/outboard-hardware/premier-series-outboard-hardware/pre-73-premier-2/
 Pro Tools,Avid,daws,https://www.avid.com/pro-tools
 ProCollabs,ProCollabs,collaboration-feedback,https://www.procollabs.com/
 Prophet-6,Sequential,hardware-synths-drum-machines,https://sequential.com/product/prophet-6/
@@ -477,6 +489,7 @@ WA76-A,Warm Audio,outboard-processors,https://warmaudio.com/wa76-a
 WA76-D,Warm Audio,outboard-processors,https://warmaudio.com/wa76-d
 Waveform Pro,Tracktion,daws,https://www.tracktion.com/products/waveform-pro/
 WaveLab Pro 13,Steinberg,mixing-mastering-software,https://www.steinberg.net/wavelab/
+Waves Community Forum,Waves Audio,communities-forums,https://forum.waves.com/
 x42 Meter Collection,x42-plugins (Robin Gareus),analysis-metering,https://x42-plugins.com/x42/x42-meters
 XO,XLN Audio,sample-managers,https://www.xlnaudio.com/products/xo
 xpressor neo,elysia,outboard-processors,https://www.elysia.com/xpressor-neo/
