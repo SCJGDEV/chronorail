@@ -1,7 +1,7 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-12-24T03:15:35.126Z",
+  "generated_at": "2026-12-25T03:14:29.695Z",
   "count": 506,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
@@ -14598,8 +14598,8 @@
         "iOS"
       ],
       "formats": [],
-      "price_type": "one-time",
-      "price_note": "",
+      "price_type": "paid",
+      "price_note": "$299.99 list ($249.99 sale when checked) at Sweetwater (checked 2026-12-25; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://solidstatelogic.com/products/ssl-2-plus-mkii",
       "affiliate_ok": false,
@@ -14607,9 +14607,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-25",
+      "confidence": "high",
       "sample": false
     },
     {
