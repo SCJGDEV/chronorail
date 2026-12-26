@@ -689,14 +689,9 @@
       "short_description": "AI composition assistant that generates orchestral and electronic pieces with MIDI export.",
       "who_its_for": "Game developers and composers sketching scores",
       "platforms": [
-        "macOS",
-        "Windows",
-        "Linux",
         "Web"
       ],
-      "formats": [
-        "Standalone"
-      ],
+      "formats": [],
       "price_type": "freemium",
       "price_note": "Free (non-commercial) / €11/mo Standard / €33/mo Pro (+ VAT, billed annually)",
       "license": "Proprietary",
@@ -706,9 +701,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-26",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -2497,7 +2492,7 @@
         "AAX"
       ],
       "price_type": "one-time",
-      "price_note": "$99 list ($49 sale when checked)",
+      "price_note": "$99 list ($49 sale when checked) · UNVERIFIED (no price on maker page 2026-12-26)",
       "license": "Proprietary",
       "official_url": "https://mixedinkey.com/captain-plugins/",
       "affiliate_ok": false,
@@ -3842,7 +3837,8 @@
       "who_its_for": "Budget field recordists",
       "platforms": [
         "macOS",
-        "Windows"
+        "Windows",
+        "iOS"
       ],
       "formats": [],
       "price_type": "unknown",
