@@ -3,7 +3,7 @@
 > A free, curated, AI-readable directory of music-production tools: DAWs, plugins, sample packs, hardware, AI music tools, learning, distribution and related services. Part of ChronoWare, made by SCJG (Pagosa Springs, Colorado).
 
 ## Data
-- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 507 listings, generated 2026-12-26.
+- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 525 listings, generated 2026-12-28.
 - [Names (CSV)](https://chronorail.si/feed/names.csv): name, maker, category and official_url only, for duplicate checks.
 - [Categories](https://chronorail.si/data/categories.json): 29 category slugs with module codes.
 - [Stacks](https://chronorail.si/data/stacks.json): curated lists of listing IDs.
@@ -25,14 +25,14 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 ## Categories with listings
 - DW DAWs (daws): 14
 - VI Virtual Instruments (virtual-instruments): 26
-- FX Effects Plugins (effects-plugins): 28
-- MD Utility & MIDI Plugins (utility-midi-plugins): 13
-- SP Sample Packs & Libraries (sample-packs-libraries): 13
+- FX Effects Plugins (effects-plugins): 34
+- MD Utility & MIDI Plugins (utility-midi-plugins): 14
+- SP Sample Packs & Libraries (sample-packs-libraries): 15
 - SM Sample Managers (sample-managers): 13
-- IF Audio Interfaces (audio-interfaces): 13
-- KB MIDI Controllers & Keyboards (midi-controllers-keyboards): 14
-- MN Monitors & Headphones (monitors-headphones): 13
-- MC Microphones (microphones): 14
+- IF Audio Interfaces (audio-interfaces): 15
+- KB MIDI Controllers & Keyboards (midi-controllers-keyboards): 16
+- MN Monitors & Headphones (monitors-headphones): 15
+- MC Microphones (microphones): 16
 - HS Hardware Synths & Drum Machines (hardware-synths-drum-machines): 13
 - OB Outboard Processors (outboard-processors): 42
 - AG AI Music Generation (ai-music-generation): 13
@@ -44,7 +44,7 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 - MK Marketplaces (marketplaces): 13
 - CO Collaboration & Feedback (collaboration-feedback): 17
 - NT Notation & Scoring (notation-scoring): 24
-- DJ Live & DJ Performance (live-dj-performance): 13
+- DJ Live & DJ Performance (live-dj-performance): 14
 - MB Mobile Music Apps (mobile-music-apps): 13
 - FR Field Recording & Sound Design (field-recording-sound-design): 27
 - PR Publishing, Rights & Metadata (publishing-rights-metadata): 33

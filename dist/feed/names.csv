@@ -28,6 +28,7 @@ Amuse,Amuseio AB,distribution-aggregators,https://www.amuse.io/
 Animoog Z,Moog Music,mobile-music-apps,https://software.moogmusic.com/synthesizers
 Apollo Twin X Gen 2,Universal Audio,audio-interfaces,https://www.uaudio.com/products/apollo-twin-x
 APRA AMCOS,APRA AMCOS,publishing-rights-metadata,https://www.apraamcos.com.au/music-creators/join-as-a-writer
+Arcade,Output,sample-packs-libraries,https://output.com/products/arcade
 Ardour,Ardour Community,daws,https://ardour.org/
 Ardour Forums,Ardour,communities-forums,https://discourse.ardour.org/
 ASCAP,ASCAP,publishing-rights-metadata,https://www.ascap.com/
@@ -84,6 +85,7 @@ Comp-3A,Golden Age Audio,outboard-processors,https://goldenageaudio.com/outboard
 Comp-54 MKIII,Golden Age Audio,outboard-processors,https://goldenageaudio.com/outboard-hardware/compressors/comp-54-mkiii/
 ComposerCloud+,EastWest Sounds,sample-packs-libraries,https://www.soundsonline.com/composercloud
 COSMOS Sample Finder,Waves,sample-managers,https://www.waves.com/plugins/cosmos-sample-finder
+Couture,Auburn Sounds,effects-plugins,https://www.auburnsounds.com/products/Couture.html
 Cross DJ,Mixvibes,live-dj-performance,https://www.mixvibes.com/cross-dj
 Cthulhu,Xfer Records,utility-midi-plugins,https://xferrecords.com/products/cthulhu
 Cubase,Steinberg,daws,https://www.steinberg.net/cubase/
@@ -104,6 +106,7 @@ Distressor (EL8 / EL8-X),Empirical Labs,outboard-processors,https://www.empirica
 DistroKid,DistroKid,distribution-aggregators,https://distrokid.com/
 Ditto Music,Ditto Music,distribution-aggregators,https://dittomusic.com/
 Diva,u-he,virtual-instruments,https://u-he.com/products/diva/
+DJ.Studio,DJ.Studio,live-dj-performance,https://dj.studio/pro-djs
 djay Pro,Algoriddim,live-dj-performance,https://www.algoriddim.com/apps
 DJUCED,Hercules,live-dj-performance,https://www.djuced.com/
 Dorico,Steinberg,notation-scoring,https://www.steinberg.net/dorico/
@@ -113,6 +116,7 @@ DR-40X,TASCAM,field-recording-sound-design,https://tascam.com/us/product/dr-40x/
 Drambo,BeepStreet,mobile-music-apps,https://www.beepstreet.com/ios/drambo
 Drumazon,D16 Group,drum-groove-tools,https://d16.pl/drumazon2
 DrumComputer,Sugar Bytes,drum-groove-tools,https://sugar-bytes.de/drumcomputer
+DT 770 PRO X,beyerdynamic,monitors-headphones,https://north-america.beyerdynamic.com/p/dt-770-pro-x
 DT 990 PRO,beyerdynamic,monitors-headphones,https://north-america.beyerdynamic.com/p/dt-990-pro
 EarMaster,EarMaster,learning-education,https://www.earmaster.com/products/ear-training-sight-singing/earmaster-software.html
 Easy Song,Easy Song,publishing-rights-metadata,https://www.easysong.com/
@@ -147,6 +151,7 @@ FL Studio,Image-Line,daws,https://www.image-line.com/fl-studio/
 FL Studio Forum,Image-Line,communities-forums,https://forum.image-line.com/
 FL Studio Mobile,Image-Line,mobile-music-apps,https://www.image-line.com/fl-studio-mobile
 Flat,Tutteo,notation-scoring,https://flat.io/
+FLkey 37 MK2,Novation,midi-controllers-keyboards,https://novationmusic.com/products/flkey-37
 Flow Music,Google,ai-music-generation,https://www.flowmusic.app/
 Flowthru,Flowthru,publishing-rights-metadata,https://flowthru.com/
 Fog Convolver 2,AudioThing,field-recording-sound-design,https://www.audiothing.net/effects/fog-convolver/
@@ -179,8 +184,10 @@ Hookpad,Hooktheory,notation-scoring,https://www.hooktheory.com/hookpad
 HS8,Yamaha,monitors-headphones,https://usa.yamaha.com/products/proaudio/speakers/hs_series/index.html
 Hydrasynth,ASM,hardware-synths-drum-machines,https://www.ashunsoundmachines.com/hydrasynth-key
 iD14 MKII,Audient,audio-interfaces,https://audient.com/products/audio-interfaces/id14/overview/
+iD2+ MK3,Audient,audio-interfaces,https://audient.com/products/audio-interfaces/id2-plus/overview/
 iLoud Micro Monitor Pro,IK Multimedia,monitors-headphones,https://ikmultimedia.com/en-us/products/iloudmmpro
 Impact LX mk3,Nektar,midi-controllers-keyboards,https://nektartech.com/products/impact-lxmk3/
+IN-5,Kali Audio,monitors-headphones,https://www.kaliaudio.com/independence
 Inner Pitch,Auburn Sounds,effects-plugins,https://www.auburnsounds.com/products/InnerPitch.html
 Insight,iZotope,analysis-metering,https://www.izotope.com/en/products/insight.html
 International Standard Recording Code (ISRC),IFPI,publishing-rights-metadata,https://isrc.ifpi.org/
@@ -193,8 +200,10 @@ JDI,Radial Engineering,outboard-processors,https://www.radialeng.com/product/jdi
 JUDE-MP,Warm Audio,outboard-processors,https://warmaudio.com/sound-techniques-jude-preamp
 KeyLab mk3,Arturia,midi-controllers-keyboards,https://www.arturia.com/products/hybrid-synths/keylab-mk3/overview
 Keyscape,Spectrasonics,virtual-instruments,https://www.spectrasonics.net/products/keyscape/
+Keystage 49,KORG,midi-controllers-keyboards,https://korgusshop.com/products/keystage-49
 KH 120 II,Neumann,monitors-headphones,https://www.neumann.com/en-us/products/monitors/kh-120-ii
 Kid3,KDE,publishing-rights-metadata,https://kid3.kde.org/
+Kilohearts Essentials,Kilohearts,effects-plugins,https://kilohearts.com/products/kilohearts_essentials
 KnobCloud,KnobCloud,marketplaces,https://knobcloud.com/
 Koala Sampler,Elf Audio,mobile-music-apps,https://www.koalasampler.com/
 Komplete,Native Instruments,sample-packs-libraries,https://www.native-instruments.com/en/specials/komplete/komplete-15/
@@ -231,8 +240,10 @@ Loopy Pro,Loopy Pro,mobile-music-apps,https://loopypro.com/
 Loopy Pro Forum,Loopy Pro,communities-forums,https://forum.loopypro.com/
 Loudly,Loudly,ai-music-generation,https://loudly.com/
 LP-6 V2 (Lone Pine),Kali Audio,monitors-headphones,https://www.kaliaudio.com/lone-pine-studio-monitors
+LS-208,Lauten Audio,microphones,https://shop.lautenaudio.com/products/ls-208
 LS-P5,OM SYSTEM,field-recording-sound-design,https://explore.omsystem.com/us/en/ls-p5-black
 LSP Plugins,LSP Project,effects-plugins,https://lsp-plug.in/
+M2,MOTU,audio-interfaces,https://motu.com/en-us/products/m-series/m2/specs/
 M4,MOTU,audio-interfaces,https://motu.com/en-us/products/m-series/m4/
 MainStage,Apple,live-dj-performance,https://www.apple.com/mainstage/
 Manipulator,Polyverse Music,vocal-tools,https://polyversemusic.com/products/manipulator/
@@ -243,6 +254,7 @@ Melodics,Melodics Ltd,learning-education,https://melodics.com/
 Melodyne,Celemony,vocal-tools,https://www.celemony.com/en/melodyne/what-is-melodyne
 Meta,NBE Software,publishing-rights-metadata,https://www.nightbirdsevolve.com/meta/
 Metaplugin,DDMF,utility-midi-plugins,https://ddmf.eu/metaplugin-chainer-vst-au-rtas-aax-wrapper/
+MFreeFXBundle,MeldaProduction,effects-plugins,https://www.meldaproduction.com/MFreeFXBundle
 MicroFreak,Arturia,hardware-synths-drum-machines,https://www.arturia.com/store/microfreak
 Microtonic,Sonic Charge,drum-groove-tools,https://soniccharge.com/microtonic
 MIDI Guitar 3,Jam Origin,utility-midi-plugins,https://www.jamorigin.com/
@@ -291,6 +303,7 @@ NT1 5th Generation,RØDE,microphones,https://rode.com/en/microphones/studio/nt1-
 NTG5,RØDE,microphones,https://rode.com/en-us/products/ntg5
 Nuendo,Steinberg,daws,https://www.steinberg.net/nuendo/
 OB-Xf,Surge Synth Team,virtual-instruments,https://surge-synth-team.org/ob-xf/
+OC16,Austrian Audio,microphones,https://austrian.audio/product/oc16/
 ocenaudio,Ocen Audio,field-recording-sound-design,https://www.ocenaudio.com/
 Odin 2,TheWaveWarden,virtual-instruments,https://thewavewarden.com/pages/odin-2
 Omnisphere 3,Spectrasonics,virtual-instruments,https://www.spectrasonics.net/products/omnisphere/
@@ -352,11 +365,13 @@ Reason 14,Reason Studios,daws,https://www.reasonstudios.com/reason
 REFERENCE 3,Mastering The Mix,analysis-metering,https://www.masteringthemix.com/products/reference
 rekordbox,AlphaTheta,live-dj-performance,https://rekordbox.com/en/
 Remix,Acon Digital,ai-stems-mix-master,https://acondigital.com/products/remix
+Renegate,Auburn Sounds,effects-plugins,https://www.auburnsounds.com/products/Renegate.html
 Renoise,Renoise Team,daws,https://www.renoise.com/
 Renoise Forums,Renoise,communities-forums,https://forum.renoise.com/
 Resonic Player,Resonic,sample-managers,https://resonic.at/
 Reverb,Reverb.com LLC,marketplaces,https://reverb.com/
 Riffer 4,Audiomodern,utility-midi-plugins,https://audiomodern.com/shop/plugins/riffer-4/
+Ripchord,Trackbout,utility-midi-plugins,https://trackbout.com/
 RipplerX,tiagolr,virtual-instruments,https://github.com/tiagolr/ripplerx
 RipX DAW,Hit'n'Mix,ai-stems-mix-master,https://hitnmix.com/
 RouteNote,RouteNote Ltd,distribution-aggregators,https://www.routenote.com/
@@ -386,6 +401,7 @@ SM57,Shure,microphones,https://www.shure.com/en-US/products/microphones/sm57
 SM7B,Shure,microphones,https://www.shure.com/en-US/products/microphones/sm7b
 smart:EQ,sonible,ai-stems-mix-master,https://www.sonible.com/smarteq4/
 smart:limit,sonible,mixing-mastering-software,https://www.sonible.com/smartlimit/
+Snap Heap,Kilohearts,effects-plugins,https://kilohearts.com/products/snap_heap/
 SOCAN,SOCAN,publishing-rights-metadata,https://www.socan.com/
 Songfile,The Harry Fox Agency,publishing-rights-metadata,https://songfile.com/
 Songsterr,Songsterr,notation-scoring,https://www.songsterr.com/
@@ -441,6 +457,7 @@ TagScanner,Sergey Serkov,publishing-rights-metadata,https://www.xdlab.ru/en/
 Tape Op,Tape Op,communities-forums,https://tapeop.com/
 Tape Op Message Board,Tape Op,communities-forums,https://messageboard.tapeop.com/
 TDR Limiter 6 GE,Tokyo Dawn Labs,mixing-mastering-software,https://www.tokyodawn.net/tdr-limiter6-ge/
+TDR Nova,Tokyo Dawn Labs,effects-plugins,https://www.tokyodawn.net/tdr-nova/
 TDR Prism,Tokyo Dawn Labs,analysis-metering,https://www.tokyodawn.net/tdr-prism/
 Tenacity,Tenacity team,field-recording-sound-design,https://tenacityaudio.org/
 TEOTE,Voxengo,mixing-mastering-software,https://www.voxengo.com/product/teote/
@@ -451,6 +468,7 @@ ToneGym,SoundGym LTD,learning-education,https://tonegym.co/
 ToneHub,STL Tones,guitar-amp-tools,https://www.stltones.com/products/stl-tonehub-plugin
 TONEX,IK Multimedia,guitar-amp-tools,https://www.ikmultimedia.com/products/tonex/
 Too Lost,Too Lost,distribution-aggregators,https://toolost.com/
+Tracklib,Tracklib,sample-packs-libraries,https://www.tracklib.com/
 Traktor Pro,Native Instruments,live-dj-performance,https://www.native-instruments.com/en/products/traktor/dj-software/traktor-pro-4/
 Traveler,Tonsturm,effects-plugins,https://tonsturm.com/product/traveler
 Triaz,Wave Alchemy,drum-groove-tools,https://www.wavealchemy.co.uk/product/triaz/
