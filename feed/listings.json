@@ -1,7 +1,7 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-12-28T03:16:04.393Z",
+  "generated_at": "2026-12-28T03:19:28.348Z",
   "count": 525,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
@@ -1918,7 +1918,7 @@
         "Standalone"
       ],
       "price_type": "freemium",
-      "price_note": "Free account / optional Membership (price behind sign-up)",
+      "price_note": "Free account / optional Pro membership $14.99/mo or $149/yr ($70 first-year sale when checked)",
       "license": "Proprietary",
       "official_url": "https://www.bandlab.com/",
       "affiliate_ok": false,
@@ -1926,9 +1926,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -3930,7 +3930,7 @@
         "Standalone"
       ],
       "price_type": "freemium",
-      "price_note": "Free download / PRO subscription (price shown in app only)",
+      "price_note": "Free download / PRO subscription $49.99/yr (7-day free trial)",
       "license": "Proprietary",
       "official_url": "https://www.algoriddim.com/apps",
       "affiliate_ok": false,
@@ -3938,9 +3938,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -8539,8 +8539,8 @@
         "iOS"
       ],
       "formats": [],
-      "price_type": "one-time",
-      "price_note": "$269.95 · UNVERIFIED",
+      "price_type": "paid",
+      "price_note": "$277.15 at Sweetwater (checked 2026-12-01; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://motu.com/en-us/products/m-series/m4/",
       "affiliate_ok": false,
@@ -8548,9 +8548,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-01",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -8866,7 +8866,7 @@
         "AAX"
       ],
       "price_type": "one-time",
-      "price_note": "$59 · UNVERIFIED",
+      "price_note": "$59",
       "license": "Proprietary",
       "official_url": "https://ddmf.eu/metaplugin-chainer-vst-au-rtas-aax-wrapper/",
       "affiliate_ok": false,
@@ -8874,9 +8874,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "ai-sourced",
+      "verification_status": "verified",
+      "last_checked": "2026-12-16",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -9658,8 +9658,8 @@
         "iOS"
       ],
       "formats": [],
-      "price_type": "unknown",
-      "price_note": "Dealer pricing (maker lists no price)",
+      "price_type": "paid",
+      "price_note": "$169.00 list ($139.00 sale when checked) at Sweetwater (checked 2026-12-04; maker lists no price) · computer OS support UNVERIFIED",
       "license": "N/A (hardware)",
       "official_url": "https://www.akaipro.com/mpk-mini-plus/",
       "affiliate_ok": false,
@@ -12802,7 +12802,7 @@
       "platforms": [],
       "formats": [],
       "price_type": "freemium",
-      "price_note": "Free for personal and non-profit use; Pro licence price not shown · UNVERIFIED",
+      "price_note": "Free for personal and non-profit use; Pro: Personal $74.06 list ($37.03 sale when checked), Business $127.72, Small Business $374.58 · free Player platforms UNVERIFIED",
       "license": "Free for personal and non-profit use; Pro licence sold separately",
       "official_url": "https://resonic.at/",
       "affiliate_ok": false,
