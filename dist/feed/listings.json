@@ -1,7 +1,7 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-12-28T05:24:57.691Z",
+  "generated_at": "2026-12-28T10:21:01.934Z",
   "count": 525,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
@@ -2320,7 +2320,7 @@
         "AAX"
       ],
       "price_type": "one-time",
-      "price_note": "$209 (buy or rent-to-own; 20-day trial)",
+      "price_note": "$209 (buy or rent-to-own; 20-day trial) · UNVERIFIED: price not shown on maker page when checked",
       "license": "Proprietary",
       "official_url": "https://oeksound.com/plugins/bloom/",
       "affiliate_ok": false,
@@ -3688,7 +3688,7 @@
       ],
       "formats": [],
       "price_type": "one-time",
-      "price_note": "$1,149 (out of stock when checked) · UNVERIFIED: Overbridge OS support not stated on page",
+      "price_note": "$1,149 (in stock when checked) · UNVERIFIED: Overbridge OS support not stated on page",
       "license": "N/A (hardware)",
       "official_url": "https://www.elektron.se/explore/digitakt-ii",
       "affiliate_ok": false,
