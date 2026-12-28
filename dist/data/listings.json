@@ -8327,8 +8327,8 @@
         "iOS"
       ],
       "formats": [],
-      "price_type": "unknown",
-      "price_note": "No price on maker page · UNVERIFIED",
+      "price_type": "paid",
+      "price_note": "$199.95 at Vintage King (checked 2026-12-28; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://motu.com/en-us/products/m-series/m2/specs/",
       "affiliate_ok": false,
@@ -8336,9 +8336,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "medium",
+      "verification_status": "verified",
+      "last_checked": "2026-12-28",
+      "confidence": "high",
       "sample": false
     },
     {

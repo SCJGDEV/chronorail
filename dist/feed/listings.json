@@ -1,7 +1,7 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-12-28T03:19:28.348Z",
+  "generated_at": "2026-12-28T05:24:57.691Z",
   "count": 525,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
@@ -8504,8 +8504,8 @@
         "iOS"
       ],
       "formats": [],
-      "price_type": "unknown",
-      "price_note": "No price on maker page · UNVERIFIED",
+      "price_type": "paid",
+      "price_note": "$199.95 at Vintage King (checked 2026-12-28; maker lists no price)",
       "license": "N/A (hardware)",
       "official_url": "https://motu.com/en-us/products/m-series/m2/specs/",
       "affiliate_ok": false,
@@ -8513,9 +8513,9 @@
       "featured": false,
       "paid_placement": false,
       "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "medium",
+      "verification_status": "verified",
+      "last_checked": "2026-12-28",
+      "confidence": "high",
       "sample": false
     },
     {
