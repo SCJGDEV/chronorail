@@ -1,7 +1,8 @@
 /* ChronoRail anonymous error reports (telemetry Option A, Silas 2026-11-29).
    Same reporter as chronoware.si. No SDK, no cookies, no storage, no account, no location:
    one random id per page load, never saved. Sends only script errors (type, scrubbed message,
-   scrubbed stack), the page path and the site version. Off with Global Privacy Control, and on
+   stack lines), the page path and the site version. A rejected promise can carry text from anywhere,
+   so it sends its type and stack lines, never its message. Off with Global Privacy Control, and on
    any host other than chronorail.si unless ?telemetry=1.
    PostHog project token: a public write-only key, safe in client code (PostHog's own wording).
    Keep in step with the Privacy Notice in assets/legal.js: a new field means a privacy-text edit. */
@@ -10,8 +11,9 @@
   var TOKEN = "phc_BisZYySKCHeizSHxYjbNzCSp9pkfdD5KX5qYD2hyWhSA";
   var URL_CAPTURE = "https://us.i.posthog.com/i/v0/e/";
   var APP = "chronorail";
-  var BUILD = "cr-v17";
+  var BUILD = "cr-v22";
   var MAX_PER_PAGE = 5;
+  var REJECTED = "unhandled promise rejection";
   var SCRUB = [
     [/\/Users\/[^\/\s]+/g, "~"],
     [/[A-Za-z]:\\Users\\[^\\\s]+/g, "~"],
@@ -24,6 +26,12 @@
     for (var i = 0; i < SCRUB.length; i++) t = t.replace(SCRUB[i][0], SCRUB[i][1]);
     return t.slice(0, 2000);
   }
+  /* Only the "at file:line:col" lines of a stack: its first line repeats the message. Chromium and Firefox / Safari forms. */
+  function frames(stack) {
+    return String(stack == null ? "" : stack).split("\n").filter(function (l) {
+      return /^\s*at \S.*:\d+:\d+\)?$|^[^@\s]*@\S+:\d+:\d+$/.test(l);
+    }).join("\n");
+  }
   function on() {
     if (navigator.globalPrivacyControl === true) return false;
     return location.hostname === "chronorail.si" || /[?&]telemetry\b/.test(location.search);
@@ -32,7 +40,7 @@
   var sent = 0, seen = {};
   function report(type, message, stack) {
     if (sent >= MAX_PER_PAGE || !on()) return;
-    var value = scrub(message), key = type + "|" + value;
+    var value = scrub(message).replace(/https?:\/\/\S+/g, "<url>"), where = scrub(stack), key = type + "|" + value + "|" + where.split("\n")[0];
     if (seen[key]) return;
     seen[key] = 1; sent++;
     var body = JSON.stringify({
@@ -42,7 +50,7 @@
         $geoip_disable: true,
         $exception_list: [{ type: type, value: value, stacktrace: { type: "raw", frames: [] }, mechanism: { handled: false } }],
         $exception_message: value,
-        stack: scrub(stack), app: APP, build: BUILD, path: location.pathname
+        stack: where, app: APP, build: BUILD, path: location.pathname
       }
     });
     try {
@@ -53,10 +61,11 @@
   }
   window.addEventListener("error", function (e) {
     var err = e.error;
-    report((err && err.name) || "Error", (err && err.message) || e.message, (err && err.stack) || (e.filename + ":" + e.lineno + ":" + e.colno));
+    report((err && err.name) || "Error", (err && err.message) || e.message, frames(err && err.stack) || (e.filename + ":" + e.lineno + ":" + e.colno));
   });
   window.addEventListener("unhandledrejection", function (e) {
-    var r = e.reason;
-    report((r && r.name) || "UnhandledRejection", (r && r.message) || "", (r && r.stack) || "");
+    /* Anything that isn't an Error could name itself with free text, so it gets a fixed type. */
+    var err = e.reason instanceof Error ? e.reason : null;
+    report((err && err.name) || "UnhandledRejection", REJECTED, frames(err && err.stack));
   });
 })();
