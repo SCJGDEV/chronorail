@@ -1,7 +1,7 @@
 {
   "name": "ChronoRail listings feed",
   "schema_version": 1,
-  "generated_at": "2026-12-30T03:15:07.352Z",
+  "generated_at": "2026-12-30T09:52:00.100Z",
   "count": 551,
   "sample": false,
   "license_note": "Listing data is curated by SCJG. Descriptions are SCJG's own words. Verify details on each official_url.",
@@ -2281,6 +2281,7 @@
         "Windows"
       ],
       "formats": [
+        "VST2",
         "VST3",
         "AU",
         "AAX",
@@ -7793,8 +7794,15 @@
       ],
       "short_description": "Subscription app for performing Foley, ambiences and whooshes in real time.",
       "who_its_for": "Producers and editors needing quick custom sound effects",
-      "platforms": [],
-      "formats": [],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST",
+        "AU",
+        "AAX"
+      ],
       "price_type": "subscription",
       "price_note": "Studio $19.99 / Pro $49.99 / Max $83.33 per month billed yearly (list); free trial; monthly-billing prices, OS and plugin formats UNVERIFIED",
       "license": "UNVERIFIED",
