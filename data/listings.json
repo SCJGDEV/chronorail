@@ -599,6 +599,34 @@
       "sample": false
     },
     {
+      "id": "aida-dsp-aida-x",
+      "name": "AIDA-X",
+      "maker": "AIDA DSP",
+      "category": "guitar-amp-tools",
+      "subcategory": "",
+      "tags": [],
+      "short_description": "Amp modeler plugin that loads machine-learned captures of guitar amps and pedals.",
+      "who_its_for": "Guitarists using amp captures in a DAW",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [],
+      "price_type": "unknown",
+      "price_note": "Price not on maker page · UNVERIFIED; plugin formats UNVERIFIED",
+      "license": "UNVERIFIED",
+      "official_url": "https://aida-x.cc/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
       "id": "airgigs",
       "name": "AirGigs",
       "maker": "AirGigs",
@@ -2573,6 +2601,31 @@
       "sample": false
     },
     {
+      "id": "cranborne-audio-camden-ec2",
+      "name": "Camden EC2",
+      "maker": "Cranborne Audio",
+      "category": "outboard-processors",
+      "subcategory": "",
+      "tags": [],
+      "short_description": "Rackmount two-channel mic preamp and signal processor with a dual headphone mixer.",
+      "who_its_for": "Recordists who need two preamps and headphone mixing in one box",
+      "platforms": [],
+      "formats": [],
+      "price_type": "paid",
+      "price_note": "$999.00 at Sweetwater (checked 2026-12-30; maker lists no price)",
+      "license": "N/A (hardware)",
+      "official_url": "https://www.cranborne-audio.com/camdenec2",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-30",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "mixed-in-key-captain-plugins-epic",
       "name": "Captain Plugins Epic",
       "maker": "Mixed In Key",
@@ -4046,40 +4099,6 @@
       "sample": false
     },
     {
-      "id": "tascam-dr-40x",
-      "name": "DR-40X",
-      "maker": "TASCAM",
-      "category": "field-recording-sound-design",
-      "subcategory": "handheld-recorder",
-      "tags": [
-        "recorder",
-        "handheld",
-        "usb-interface",
-        "hardware"
-      ],
-      "short_description": "Handheld four-track recorder with built-in mics, XLR inputs and a USB interface mode.",
-      "who_its_for": "Budget field recordists",
-      "platforms": [
-        "macOS",
-        "Windows",
-        "iOS"
-      ],
-      "formats": [],
-      "price_type": "unknown",
-      "price_note": "No price on maker page · UNVERIFIED; platforms = USB interface mode (USB 2.0+)",
-      "license": "N/A (hardware)",
-      "official_url": "https://tascam.com/us/product/dr-40x/top",
-      "affiliate_ok": false,
-      "affiliate_url": "",
-      "featured": false,
-      "paid_placement": false,
-      "scjg_owned": false,
-      "verification_status": "unverified",
-      "last_checked": "",
-      "confidence": "medium",
-      "sample": false
-    },
-    {
       "id": "beepstreet-drambo",
       "name": "Drambo",
       "maker": "BeepStreet",
@@ -5237,6 +5256,44 @@
       "sample": false
     },
     {
+      "id": "audiothing-filterjam",
+      "name": "Filterjam",
+      "maker": "AudioThing",
+      "category": "effects-plugins",
+      "subcategory": "",
+      "tags": [],
+      "short_description": "Resonant filter that splits audio into four bands, then sums or multiplies them.",
+      "who_its_for": "Electronic producers and sound designers",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "iOS"
+      ],
+      "formats": [
+        "VST2",
+        "VST3",
+        "AU",
+        "AAX",
+        "CLAP",
+        "AUv3",
+        "Standalone"
+      ],
+      "price_type": "free",
+      "price_note": "Free (email required for the download link); AUv3 and Standalone are iOS only",
+      "license": "UNVERIFIED",
+      "official_url": "https://www.audiothing.net/effects/filterjam/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-30",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "sjoerd-van-kreel-firefly-synth-2",
       "name": "Firefly Synth 2",
       "maker": "Sjoerd van Kreel",
@@ -6113,6 +6170,36 @@
       "sample": false
     },
     {
+      "id": "guitarix",
+      "name": "Guitarix",
+      "maker": "Guitarix",
+      "category": "guitar-amp-tools",
+      "subcategory": "",
+      "tags": [],
+      "short_description": "Virtual guitar amp and effects rack for Linux that runs on the JACK audio system.",
+      "who_its_for": "Linux guitarists and open-source studio users",
+      "platforms": [
+        "Linux"
+      ],
+      "formats": [
+        "LV2",
+        "Standalone"
+      ],
+      "price_type": "free",
+      "price_note": "Free (open source); can be built from source on macOS and BSD",
+      "license": "GPL-2.0",
+      "official_url": "https://guitarix.org/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-30",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "zoom-h1-xlr",
       "name": "H1 XLR",
       "maker": "Zoom",
@@ -6843,6 +6930,39 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "klanghelm-ivgi",
+      "name": "IVGI",
+      "maker": "Klanghelm",
+      "category": "effects-plugins",
+      "subcategory": "",
+      "tags": [],
+      "short_description": "Saturation and distortion plugin with asymmetry and frequency-response controls.",
+      "who_its_for": "Mix engineers adding subtle analog warmth",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST",
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "price_type": "free",
+      "price_note": "Free (freeware)",
+      "license": "UNVERIFIED",
+      "official_url": "https://klanghelm.com/contents/products/IVGI",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-30",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -9507,6 +9627,39 @@
       "sample": false
     },
     {
+      "id": "klanghelm-mjuc-jr",
+      "name": "MJUC jr.",
+      "maker": "Klanghelm",
+      "category": "effects-plugins",
+      "subcategory": "",
+      "tags": [],
+      "short_description": "Tube-style variable-mu compressor with two knobs and three timing modes.",
+      "who_its_for": "Budget home-studio mixers",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST",
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "price_type": "free",
+      "price_note": "Free (freeware)",
+      "license": "UNVERIFIED",
+      "official_url": "https://klanghelm.com/contents/products/MJUCjr",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-30",
+      "confidence": "high",
+      "sample": false
+    },
+    {
       "id": "sennheiser-mkh-416",
       "name": "MKH 416",
       "maker": "Sennheiser",
@@ -9637,6 +9790,33 @@
       "price_note": "Price not on maker page · UNVERIFIED",
       "license": "UNVERIFIED",
       "official_url": "https://www.zubersoft.com/mobilesheets/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "unverified",
+      "last_checked": "",
+      "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "mod-audio-forum",
+      "name": "MOD Audio Forum",
+      "maker": "MOD Audio",
+      "category": "communities-forums",
+      "subcategory": "",
+      "tags": [],
+      "short_description": "Official forum for MOD pedalboard devices, pedalboards, plugins and neural amp models.",
+      "who_its_for": "MOD device owners and open-source plugin builders",
+      "platforms": [
+        "Web"
+      ],
+      "formats": [],
+      "price_type": "free",
+      "price_note": "Readable without sign-in; sign up to post; no fees shown · UNVERIFIED",
+      "license": "N/A (service)",
+      "official_url": "https://forum.mod.audio/",
       "affiliate_ok": false,
       "affiliate_url": "",
       "featured": false,
@@ -12080,6 +12260,41 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "ai-sourced",
+      "sample": false
+    },
+    {
+      "id": "polyphone",
+      "name": "Polyphone",
+      "maker": "Polyphone",
+      "category": "sample-managers",
+      "subcategory": "",
+      "tags": [],
+      "short_description": "SoundFont editor for building sampled instruments, with a plugin to play them in a DAW.",
+      "who_its_for": "Sample-instrument builders and Linux producers",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "formats": [
+        "VST3",
+        "AU",
+        "CLAP",
+        "LV2",
+        "Standalone"
+      ],
+      "price_type": "free",
+      "price_note": "Free (open source)",
+      "license": "Open source (licence name UNVERIFIED)",
+      "official_url": "https://www.polyphone.io/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-30",
+      "confidence": "high",
       "sample": false
     },
     {
@@ -16161,6 +16376,39 @@
       "verification_status": "unverified",
       "last_checked": "",
       "confidence": "medium",
+      "sample": false
+    },
+    {
+      "id": "tokyo-dawn-labs-tdr-kotelnikov",
+      "name": "TDR Kotelnikov",
+      "maker": "Tokyo Dawn Labs",
+      "category": "mixing-mastering-software",
+      "subcategory": "",
+      "tags": [],
+      "short_description": "Wideband compressor for the stereo bus with separate peak and RMS release controls.",
+      "who_its_for": "Home-studio mixing and mastering engineers",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "formats": [
+        "VST2",
+        "VST3",
+        "AU",
+        "AAX"
+      ],
+      "price_type": "free",
+      "price_note": "Free; the Gentleman's Edition is a separate paid product",
+      "license": "UNVERIFIED",
+      "official_url": "https://www.tokyodawn.net/tdr-kotelnikov/",
+      "affiliate_ok": false,
+      "affiliate_url": "",
+      "featured": false,
+      "paid_placement": false,
+      "scjg_owned": false,
+      "verification_status": "verified",
+      "last_checked": "2026-12-30",
+      "confidence": "high",
       "sample": false
     },
     {
