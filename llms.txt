@@ -3,7 +3,7 @@
 > A free, curated, AI-readable directory of music-production tools: DAWs, plugins, sample packs, hardware, AI music tools, learning, distribution and related services. Part of ChronoWare, made by SCJG (Pagosa Springs, Colorado).
 
 ## Data
-- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 543 listings, generated 2026-12-29.
+- [Listings feed (JSON)](https://chronorail.si/feed/listings.json): every listing with all fields. 551 listings, generated 2026-12-30.
 - [Names (CSV)](https://chronorail.si/feed/names.csv): name, maker, category and official_url only, for duplicate checks.
 - [Categories](https://chronorail.si/data/categories.json): 29 category slugs with module codes.
 - [Stacks](https://chronorail.si/data/stacks.json): curated lists of listing IDs.
@@ -25,19 +25,19 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 ## Categories with listings
 - DW DAWs (daws): 14
 - VI Virtual Instruments (virtual-instruments): 26
-- FX Effects Plugins (effects-plugins): 34
+- FX Effects Plugins (effects-plugins): 37
 - MD Utility & MIDI Plugins (utility-midi-plugins): 14
 - SP Sample Packs & Libraries (sample-packs-libraries): 15
-- SM Sample Managers (sample-managers): 13
+- SM Sample Managers (sample-managers): 14
 - IF Audio Interfaces (audio-interfaces): 15
 - KB MIDI Controllers & Keyboards (midi-controllers-keyboards): 16
 - MN Monitors & Headphones (monitors-headphones): 15
 - MC Microphones (microphones): 16
 - HS Hardware Synths & Drum Machines (hardware-synths-drum-machines): 13
-- OB Outboard Processors (outboard-processors): 43
+- OB Outboard Processors (outboard-processors): 44
 - AG AI Music Generation (ai-music-generation): 13
 - AS AI Stems, Mix & Master (ai-stems-mix-master): 14
-- MX Mixing & Mastering Software (mixing-mastering-software): 13
+- MX Mixing & Mastering Software (mixing-mastering-software): 14
 - MT Analysis & Metering (analysis-metering): 16
 - ED Learning & Education (learning-education): 15
 - DS Distribution & Aggregators (distribution-aggregators): 14
@@ -46,9 +46,9 @@ id, name, maker, category, subcategory, tags[], short_description, who_its_for, 
 - NT Notation & Scoring (notation-scoring): 27
 - DJ Live & DJ Performance (live-dj-performance): 15
 - MB Mobile Music Apps (mobile-music-apps): 16
-- FR Field Recording & Sound Design (field-recording-sound-design): 30
+- FR Field Recording & Sound Design (field-recording-sound-design): 29
 - PR Publishing, Rights & Metadata (publishing-rights-metadata): 36
-- CM Communities & Forums (communities-forums): 29
-- GT Guitar & Amp Tools (guitar-amp-tools): 13
+- CM Communities & Forums (communities-forums): 30
+- GT Guitar & Amp Tools (guitar-amp-tools): 15
 - VX Vocal Tools (vocal-tools): 15
 - DR Drum & Groove Tools (drum-groove-tools): 13

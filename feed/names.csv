@@ -17,6 +17,7 @@ Ableton Live,Ableton,daws,https://www.ableton.com/en/live/
 Addictive Drums,XLN Audio,drum-groove-tools,https://www.xlnaudio.com/products/addictive_drums_2
 ADPTR Audio Metric AB,ADPTR Audio,analysis-metering,https://www.plugin-alliance.com/en/products/adptr_metricab.html
 ADSR Sample Manager,ADSR Sounds,sample-managers,https://www.adsrsounds.com/product/software/adsr-sample-manager/
+AIDA-X,AIDA DSP,guitar-amp-tools,https://aida-x.cc/
 AirGigs,AirGigs,marketplaces,https://www.airgigs.com/
 Airwindows Consolidated,Airwindows,effects-plugins,https://www.airwindows.com/airwindows-consolidated/
 AIVA,Aiva Technologies SARL,ai-music-generation,https://www.aiva.ai/
@@ -75,6 +76,7 @@ bx_masterdesk PRO,Brainworx,mixing-mastering-software,https://www.plugin-allianc
 C414 XLII,AKG,microphones,https://www.akg.com/C414+XLII.html
 Camden 500,Cranborne Audio,outboard-processors,https://www.cranborne-audio.com/camden500
 Camden EC1,Cranborne Audio,outboard-processors,https://www.cranborne-audio.com/camdenec1
+Camden EC2,Cranborne Audio,outboard-processors,https://www.cranborne-audio.com/camdenec2
 Captain Plugins Epic,Mixed In Key,utility-midi-plugins,https://mixedinkey.com/captain-plugins/
 Cardinal,DISTRHO,virtual-instruments,https://cardinal.kx.studio/
 CD Baby,Downtown Music Holdings,distribution-aggregators,https://cdbaby.com/
@@ -117,7 +119,6 @@ DJUCED,Hercules,live-dj-performance,https://www.djuced.com/
 Dorico,Steinberg,notation-scoring,https://www.steinberg.net/dorico/
 dpMeter5,TBProAudio,analysis-metering,https://www.tbproaudio.de/products/dpmeter
 DR-05XP,TASCAM,field-recording-sound-design,https://tascam.com/us/product/dr-05xp/top
-DR-40X,TASCAM,field-recording-sound-design,https://tascam.com/us/product/dr-40x/top
 Drambo,BeepStreet,mobile-music-apps,https://www.beepstreet.com/ios/drambo
 Drumazon,D16 Group,drum-groove-tools,https://d16.pl/drumazon2
 DrumComputer,Sugar Bytes,drum-groove-tools,https://sugar-bytes.de/drumcomputer
@@ -152,6 +153,7 @@ Fender Studio Pro,Fender,daws,https://www.fender.com/products/fender-studio-pro
 Ferrite Recording Studio,Wooji Juice,mobile-music-apps,https://www.wooji-juice.com/products/ferrite/
 FetHead,Triton Audio,outboard-processors,https://www.tritonaudio.com/product/fethead/
 Filepass,Filepass,collaboration-feedback,https://filepass.com/
+Filterjam,AudioThing,effects-plugins,https://www.audiothing.net/effects/filterjam/
 Firefly Synth 2,Sjoerd van Kreel,virtual-instruments,https://firefly-synth.com/
 FL Studio,Image-Line,daws,https://www.image-line.com/fl-studio/
 FL Studio Forum,Image-Line,communities-forums,https://forum.image-line.com/
@@ -178,6 +180,7 @@ Groove3,Groove3 Inc.,learning-education,https://www.groove3.com/
 GroupDIY,GroupDIY,communities-forums,https://groupdiy.com/
 Guitar Pro 8,Arobas Music,notation-scoring,https://www.guitar-pro.com/
 Guitar Rig 7 Pro,Native Instruments,guitar-amp-tools,https://www.native-instruments.com/products/guitar-rig-pro
+Guitarix,Guitarix,guitar-amp-tools,https://guitarix.org/
 H1 XLR,Zoom,field-recording-sound-design,https://zoomcorp.com/en/us/handheld-recorders/handheld-recorders/h1-xlr/
 H1essential,Zoom,field-recording-sound-design,https://zoomcorp.com/en/us/handheld-recorders/handheld-recorders/h1essential/
 H2essential,Zoom,field-recording-sound-design,https://zoomcorp.com/en/us/handheld-recorders/handheld-recorders/h2essential/
@@ -202,6 +205,7 @@ Insight,iZotope,analysis-metering,https://www.izotope.com/en/products/insight.ht
 International Standard Recording Code (ISRC),IFPI,publishing-rights-metadata,https://isrc.ifpi.org/
 iReal Pro,Technimo,notation-scoring,https://www.irealpro.com/
 ISRC Finder,Soundcharts,publishing-rights-metadata,https://soundcharts.com/en/isrc-finder
+IVGI,Klanghelm,effects-plugins,https://klanghelm.com/contents/products/IVGI
 iZotope RX,iZotope,ai-stems-mix-master,https://www.izotope.com/en/products/rx.html
 J48,Radial Engineering,outboard-processors,https://www.radialeng.com/product/j48
 Jamulus,Jamulus project,collaboration-feedback,https://jamulus.app/
@@ -281,10 +285,12 @@ Mixed In Key 12 Pro,Mixed In Key,live-dj-performance,https://mixedinkey.com/pro/
 MixPre-3 II,Sound Devices,field-recording-sound-design,https://www.sounddevices.com/product/mixpre-3-ii/
 MixPre-6 II,Sound Devices,field-recording-sound-design,https://www.sounddevices.com/product/mixpre-6-ii/
 Mixxx,Mixxx,live-dj-performance,https://mixxx.org/
+MJUC jr.,Klanghelm,effects-plugins,https://klanghelm.com/contents/products/MJUCjr
 MKH 416,Sennheiser,field-recording-sound-design,https://www.sennheiser.com/en-us/catalog/products/microphones/mkh-416/mkh-416-001511
 MLoudnessAnalyzer,MeldaProduction,analysis-metering,https://www.meldaproduction.com/MLoudnessAnalyzer
 MMultiAnalyzer,MeldaProduction,analysis-metering,https://www.meldaproduction.com/MMultiAnalyzer
 MobileSheets,Zubersoft,notation-scoring,https://www.zubersoft.com/mobilesheets/
+MOD Audio Forum,MOD Audio,communities-forums,https://forum.mod.audio/
 Mod Wiggler,Mod Wiggler LLC,communities-forums,https://www.modwiggler.com/
 Modern and Massive,GetGood Drums,drum-groove-tools,https://ggd.co/
 Moises,Moises Systems,ai-stems-mix-master,https://moises.ai/
@@ -356,6 +362,7 @@ Plugin Boutique,Plugin Boutique,marketplaces,https://www.pluginboutique.com/
 Podium,studiop5,notation-scoring,https://studiop5.org/
 Podolski,u-he,virtual-instruments,https://u-he.com/products/podolski/
 PolyBrute 12,Arturia,hardware-synths-drum-machines,https://www.arturia.com/products/hardware-synths/polybrute-12/overview
+Polyphone,Polyphone,sample-managers,https://www.polyphone.io/
 Portacapture X6,TASCAM,field-recording-sound-design,https://tascam.com/us/product/portacapture_x6/top
 Portacapture X8,Tascam,field-recording-sound-design,https://tascam.com/us/product/portacapture_x8
 Portal,Output,effects-plugins,https://output.com/products/portal
@@ -473,6 +480,7 @@ T-RackS 6,IK Multimedia,mixing-mastering-software,https://ikmultimedia.com/produ
 TagScanner,Sergey Serkov,publishing-rights-metadata,https://www.xdlab.ru/en/
 Tape Op,Tape Op,communities-forums,https://tapeop.com/
 Tape Op Message Board,Tape Op,communities-forums,https://messageboard.tapeop.com/
+TDR Kotelnikov,Tokyo Dawn Labs,mixing-mastering-software,https://www.tokyodawn.net/tdr-kotelnikov/
 TDR Limiter 6 GE,Tokyo Dawn Labs,mixing-mastering-software,https://www.tokyodawn.net/tdr-limiter6-ge/
 TDR Nova,Tokyo Dawn Labs,effects-plugins,https://www.tokyodawn.net/tdr-nova/
 TDR Prism,Tokyo Dawn Labs,analysis-metering,https://www.tokyodawn.net/tdr-prism/
