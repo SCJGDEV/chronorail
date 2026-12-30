@@ -573,7 +573,7 @@ function legal(kind) {
   const L = window.LEGAL, doc = L && L[kind];
   if (!doc) return notFound();
   setTitle(doc.title); navCurrent("");
-  render(unit(doc.title, { h1: true, cnt: L.meta.updated }, h("div", { class: "body legal" },
+  render(unit(doc.title, { h1: true, cnt: doc.updated || L.meta.updated }, h("div", { class: "body legal" },
     h("p", { class: "lead" }, doc.intro),
     doc.sections.map(([hd, parts]) => h("section", null, h("h2", null, hd),
       parts.map(x => Array.isArray(x) ? h("ul", null, x.map(li => h("li", null, li))) : h("p", null, x)))),
