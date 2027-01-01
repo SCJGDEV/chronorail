@@ -3,6 +3,7 @@
    Static requests never touch D1 or Better Auth; only /api/* runs this code first (assets.run_worker_first). */
 import { betterAuth } from "better-auth";
 import { magicLink } from "better-auth/plugins";
+import { oops } from "./oops.js";
 
 const json = (body, status = 200, headers = {}) =>
   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...headers } });
@@ -202,9 +203,10 @@ async function pushStatsToNotion(env) {
 
 export default {
   async scheduled(_ev, env, ctx) { ctx.waitUntil(pushStatsToNotion(env)); },
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const url = new URL(req.url);
     if (!url.pathname.startsWith("/api/")) return env.ASSETS.fetch(req);
+    if (url.pathname === "/api/oops") return oops(req, ctx);   // anonymous error reports; needs no account setup
     if (url.pathname === "/api/status") {
       const on = env.AUTH_ENABLED === "1" && !!env.BETTER_AUTH_SECRET && !!env.DB;
       const devEcho = env.DEV_MAGIC_LINK_ECHO === "1" && /^http:\/\/(localhost|127\.0\.0\.1)/.test(env.BASE_URL || "");
